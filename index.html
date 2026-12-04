@@ -1,0 +1,967 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>생활스포츠지도사 2급·1급 필기, NASM-CPT 무료 공부 앱 | 멸치에서 트레이너까지</title><meta name="description" content="생활스포츠지도사 2급(7과목 중 5과목)·1급(4과목) 필기와 NASM-CPT를 핵심 정리, 연습 문제, 단원 평가, 최종 모의고사로 공부하는 무료 앱. 정답과 보기마다 공개 원문 근거를 확인한 문제, 오답 노트, 설치 없이 휴대폰에서 바로."><meta name="keywords" content="생활스포츠지도사 2급 필기, 생활스포츠지도사 1급 필기, 생활체육지도사, 스포츠지도사 필기 문제, 스포츠지도사 기출, NASM-CPT, 퍼스널 트레이너 자격증, 스포츠사회학, 운동생리학, 트레이닝론"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="멸치에서 트레이너까지"><meta property="og:title" content="생활스포츠지도사 2급·1급 필기, NASM-CPT 무료 공부 앱 | 멸치에서 트레이너까지"><meta property="og:description" content="생활스포츠지도사 2급(7과목 중 5과목)·1급(4과목) 필기와 NASM-CPT를 핵심 정리, 연습 문제, 단원 평가, 최종 모의고사로 공부하는 무료 앱. 정답과 보기마다 공개 원문 근거를 확인한 문제, 오답 노트, 설치 없이 휴대폰에서 바로."><meta name="twitter:card" content="summary"><link rel="canonical" href="https://tjehdgyxps-spec.github.io/melchi-trainer/"><meta property="og:url" content="https://tjehdgyxps-spec.github.io/melchi-trainer/"><meta property="og:image" content="https://tjehdgyxps-spec.github.io/melchi-trainer/img/icon-512.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "멸치에서 트레이너까지", "description": "생활스포츠지도사 2급(7과목 중 5과목)·1급(4과목) 필기와 NASM-CPT를 핵심 정리, 연습 문제, 단원 평가, 최종 모의고사로 공부하는 무료 앱. 정답과 보기마다 공개 원문 근거를 확인한 문제, 오답 노트, 설치 없이 휴대폰에서 바로.", "inLanguage": "ko", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "url": "https://tjehdgyxps-spec.github.io/melchi-trainer/"}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1a1624"><link rel="apple-touch-icon" href="img/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"></head><body>
+<noscript><h1>멸치에서 트레이너까지: 생활스포츠지도사 2급·1급 필기, NASM-CPT 무료 공부 앱</h1><p>2급은 스포츠사회학, 스포츠교육학, 스포츠심리학, 한국체육사, 운동생리학, 운동역학, 스포츠윤리 7과목 중 5과목, 1급은 운동상해, 체육측정평가론, 트레이닝론, 건강교육론 4과목을 핵심 정리, 연습 문제, 실전 문제, 최종 모의고사로 공부한다. 정답과 보기마다 공개 원문 근거를 확인했고, 실제 기출문제가 아니라 시험 범위에 맞춰 새로 만든 연습 문제다. 자바스크립트를 켜면 바로 시작할 수 있다.</p></noscript>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* Layout: a pixel-art stage strip on top (the player character lives there), the study column below it.
+   One committed look: night-basement ink with warm paper for reading. */
+:root{
+  --ink:#16131f;        /* page ground, the basement at night */
+  --ink2:#221d30;       /* raised panels */
+  --line:#3a3350;       /* panel edges */
+  --paper:#fbf6ea;      /* reading surface */
+  --paper-ink:#2a2233;  /* text on paper */
+  --muted:#a79fbd;      /* secondary text on ink */
+  --gold:#ffcf4a;       /* primary action, rank */
+  --ok:#3fd49c;  --no:#ff6b6b;
+  --f-head:"Do Hyeon","Noto Sans KR",system-ui,sans-serif;
+  --f-body:"Noto Sans KR",system-ui,sans-serif;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:#f3effa;font-family:var(--f-body);font-size:15px;line-height:1.6}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ---------- stage ---------- */
+.stage{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;height:clamp(205px,30vh,240px);
+  background:#4e4a60 url(img/room0.png) center bottom / auto 100% repeat-x;image-rendering:pixelated;border-bottom:4px solid #0b0910;overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#0b0910}
+.hero{position:absolute;bottom:6%;width:96px;height:102px;background:var(--front,url(img/hero_s0.png)) 0 0 / 384px 99px no-repeat;image-rendering:pixelated;transform-origin:50% 100%}
+.hero.walk{background:var(--walk,url(img/walk_s0.png)) 0 0 / 384px 102px no-repeat;animation:walk .8s steps(4) infinite}
+@keyframes walk{to{background-position:-384px 0}}
+.hero.cheer{animation:cheer .5s ease-out 2}
+@keyframes cheer{50%{transform:translateY(-14px) scaleX(var(--dir,1))}}
+.say{position:absolute;bottom:calc(6% + 108px);max-width:min(260px,70vw);background:#fff;color:var(--paper-ink);font-weight:700;font-size:14px;
+  padding:6px 10px;border:3px solid #0b0910;border-radius:4px;box-shadow:0 3px 0 #0b0910;transform:translateX(-50%);opacity:0;transition:opacity .25s;pointer-events:none;white-space:normal}
+.say.on{opacity:1}
+.say::after{content:"";position:absolute;left:var(--tail,50%);bottom:-11px;margin-left:-6px;border:6px solid transparent;border-top-color:#0b0910}
+/* name plate: one game-style tag — title badge + name lead, subject progress follows as pixel pips. Same height as 메인 so both share a center line.
+   Left padding is smaller than right: the badge's round end already reads as space, so the two sides look equal */
+.rank{position:absolute;left:max(10px,env(safe-area-inset-left,0px));top:10px;display:flex;align-items:center;gap:9px;
+  background:linear-gradient(#2b2440,#1a1526);border:2px solid #0b0910;border-radius:8px;padding:0 13px 0 7px;box-sizing:border-box;height:44px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 3px 0 #0b0910}
+.pips{display:flex;align-items:center;gap:7px;padding-left:11px;border-left:1px solid rgba(255,255,255,.12);height:22px}
+.pips span{display:flex;gap:2px}
+.pips i{width:6px;height:12px;background:#3d3554;box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
+.pips i.on{background:var(--gold);box-shadow:inset 0 -2px 0 #c98f00}
+.pips em{font:700 12px/1 var(--f-body);font-style:normal;color:#c9c1dd;font-variant-numeric:tabular-nums;padding-bottom:.15em}
+.rank b{font-family:var(--f-head);font-weight:400;font-size:18px;color:var(--gold)}
+.rank span{font-size:12px;color:var(--muted)}
+/* nickname plate: gold title badge + name, like a game name tag */
+/* Do Hyeon's ink sits high in its line box (descender room 0.23em, ink below baseline only 0.08em), so equal padding looks top-heavy:
+   0.15em more on top puts the glyphs on the badge's true vertical center */
+.rank .ttl,.nickcard .ttl{display:inline-block;font-family:var(--f-head);font-size:13px;line-height:1;color:#2a1d00;background:linear-gradient(#ffe58a,#f2b21b);border:2px solid #0b0910;border-radius:999px;padding:.34em .75em .19em;box-shadow:0 2px 0 #0b0910;white-space:nowrap}
+.rank .nick{font-family:var(--f-head);font-size:18px;color:#fff;max-width:8.5em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:.2em 0 0;line-height:1.2;background:none;text-shadow:0 2px 0 #0b0910}
+.rank .nick:hover{color:var(--gold)}
+.nickcard{display:flex;align-items:center;justify-content:center;gap:10px;padding:18px;background:#0b0910 url(img/room0.png) center bottom / auto 100% repeat-x;image-rendering:pixelated;border:2px solid var(--line);border-radius:6px}
+.nickcard .ttl{font-size:16px;padding:.31em .75em .25em}
+.nickcard b{font-family:var(--f-head);font-weight:400;font-size:26px;color:#fff;text-shadow:0 2px 0 #0b0910;max-width:10em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(11,9,16,.75);padding:6px 12px 2px;border-radius:4px}
+.nickin{box-sizing:border-box;width:100%;font:700 20px var(--f-body);padding:14px;border:2px solid var(--line);border-radius:6px;background:var(--ink2);color:#fff}
+.nickin:focus{outline:none;border-color:var(--gold)}
+.nickmsg{font-size:13px;color:var(--muted)}.nickmsg.bad{color:var(--no)}
+#nickGo:disabled{opacity:.45;cursor:not-allowed}
+.ad{border:1px solid var(--line);border-radius:6px;padding:8px;background:#fff}.ad iframe{display:block;border:0}
+.ad p{margin:6px 2px 0;font-size:12px;color:#6b6280;line-height:1.4}
+.gpick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gpick button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:11px 8px 11px;background:var(--ink2);border:2px solid var(--line);border-radius:6px;color:var(--muted);font:700 15px var(--f-body)}
+.gpick button.on{border-color:var(--gold);color:var(--gold);background:#2a2338}
+.gpick i{width:72px;height:74px;background:0 0 / 288px 74px no-repeat;image-rendering:pixelated}
+.sex{display:flex;border:2px solid #0b0910;border-radius:4px;overflow:hidden;margin-left:2px}.sex button{padding:4px 10px;min-height:28px;font-size:13px;font-weight:700;color:var(--muted);background:#1a1624}.sex button.on{background:var(--gold);color:#2a1d00}
+.homebtn{position:absolute;right:max(10px,env(safe-area-inset-right,0px));top:10px;background:linear-gradient(#2b2440,#1a1526);border:2px solid #0b0910;border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 3px 0 #0b0910;padding:0 15px .11em;color:#f3effa;font-weight:700;font-size:14px;height:44px}
+.homebtn:hover{color:var(--gold)}
+@media (max-width:360px){.pips em{display:none}}
+
+/* ---------- study column ---------- */
+main{padding-block:18px 60px}
+h1,h2,h3{font-family:var(--f-head);font-weight:400;margin:0;text-wrap:balance}
+.eyebrow{font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.title{font-size:30px;line-height:1.2}
+.lead{color:var(--muted);margin:6px 0 0}
+.stack{display:flex;flex-direction:column;gap:12px}
+.chap{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;text-align:left;width:100%;background:var(--ink2);border:2px solid var(--line);border-radius:6px;padding:12px}
+.chap .no{font-family:var(--f-head);font-size:30px;color:var(--gold);text-align:center}
+.chap h3{font-size:20px}
+.chap small{display:block;color:var(--muted);font-size:12px}
+.chap[disabled]{opacity:.45;cursor:not-allowed}
+.pill{font-size:12px;border-radius:999px;padding:2px 10px;background:#2f2944;color:var(--muted);white-space:nowrap}
+.pill.go{background:var(--gold);color:#2a1d00;font-weight:700}
+.pill.done{background:var(--ok);color:#06261a;font-weight:700}
+.bar{height:6px;background:#0b0910;border-radius:3px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--gold);width:0}
+.step{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;width:100%;text-align:left;background:var(--ink2);border:2px solid var(--line);border-radius:6px;padding:14px}
+.step .tag{font-family:var(--f-head);font-size:22px;color:var(--gold);text-align:center}
+.step h3{font-size:21px}
+.step small{color:var(--muted)}
+.step.next{border-color:var(--gold)}
+.step[disabled]{opacity:.45;cursor:not-allowed}
+#main{zoom:var(--zoom,1)}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tools button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--ink2);border:2px solid var(--line);border-radius:6px;padding:12px;min-height:56px}
+.tools b{font-family:var(--f-head);font-weight:400;font-size:18px;color:var(--gold)}.tools small{color:var(--muted);font-size:12px}
+.qtools{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.qtools button{font-size:13px;color:#7a6a4a;padding:6px 10px;border:1px solid #e0d4b8;border-radius:999px;background:#fff;min-height:32px}
+.qtools .qstar.on{color:#9a6b00;border-color:#e0a800;background:#fff7d6;font-weight:700}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{flex:1;min-width:64px;padding:10px 8px;border:2px solid #e0d4b8;border-radius:6px;background:#fff;color:var(--paper-ink);font-weight:700}
+.seg button.on{border-color:#e0a800;background:#fff7d6}
+.picks{margin:8px 0}.picks button{min-width:88px}.picks button.on{background:#2a2233;border-color:#2a2233;color:#ffd75e}.picks button.on::before{content:"✓ "}
+.cal{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin-top:10px}.cal i{aspect-ratio:1;border-radius:3px;background:#ece2c9}.cal i.on{background:#1f9d6c}
+.steprow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:stretch}
+.reset{padding:0 14px;min-width:64px;border:2px solid var(--line);border-radius:6px;background:transparent;color:var(--muted);font-size:13px;font-weight:700}
+.reset:hover:not([disabled]){color:#ff9a8a;border-color:#ff9a8a}.reset[disabled]{color:#8f87a8;border-style:dashed;cursor:default}
+.qcard .btn.ghost{color:var(--paper-ink);border-color:#cdbb94;background:#fff}
+.qcard .eyebrow{color:#6b5a3a !important}
+.back{color:var(--muted);font-size:14px;padding:4px 0;align-self:flex-start}
+.btn{display:block;width:100%;text-align:center;font-family:var(--f-head);font-size:20px;background:var(--gold);color:#2a1d00;border-radius:6px;padding:12px;box-shadow:0 4px 0 #b88a00}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b88a00}
+.btn.ghost{background:transparent;color:#f3effa;box-shadow:none;border:2px solid var(--line)}
+.row{display:flex;gap:10px}.row>*{flex:1}
+
+/* reading sheet */
+.sheet{background:var(--paper);color:var(--paper-ink);border-radius:6px;padding:20px clamp(16px,4vw,28px);min-width:0}
+.sheet h1{font-size:26px}.sheet h2{font-size:22px;margin-top:28px;padding-top:14px;border-top:2px dashed #e2d7bf}
+.sheet h3{font-size:18px;margin-top:16px}
+.sheet blockquote{margin:12px 0;padding:8px 12px;background:#f1e8d2;border-radius:4px;color:#5b4c33;font-size:14px}
+.sheet blockquote p{margin:4px 0}
+.sheet table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0;color:inherit}
+.sheet .tw{overflow-x:auto}
+.sheet th{background:#2a2233;color:#fbf6ea;font-weight:700;text-align:left;padding:7px 8px}
+.sheet td{border-bottom:1px solid #e6dcc6;padding:7px 8px;vertical-align:top}
+.sheet tr:nth-child(even) td{background:#f6efdf}
+.sheet strong{color:#7a2e1f}
+.sheet hr{display:none}
+.sheet code{background:#efe4cb;padding:0 4px;border-radius:3px}
+
+/* question */
+.qhead{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.qcard{background:var(--paper);color:var(--paper-ink);border-radius:6px;padding:18px}
+.qtext{font-size:17px;font-weight:700;line-height:1.55;margin:0 0 14px}
+.bogi{white-space:pre-line;border:2px solid #2a2233;border-radius:4px;background:#fff;color:#2a2233;padding:26px 12px 10px;margin:0 0 14px;font-size:15px;line-height:1.65;position:relative}
+.bogi::before{content:"보기";position:absolute;top:-2px;left:50%;transform:translateX(-50%);background:#2a2233;color:#ffd75e;font-size:12px;font-weight:700;padding:1px 10px 2px;border-radius:0 0 4px 4px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;text-align:left;background:#fff;border:2px solid #e3d8c0;border-radius:6px;padding:10px 12px;color:var(--paper-ink)}
+.opt .l{font-family:var(--f-head);font-size:18px;color:#8a6a1a;flex:none;width:18px}
+.opt.pick{border-color:#4f7bd8;background:#eef3ff}
+.opt.ok{border-color:#1f9d6c;background:#e3f7ee}
+.opt.no{border-color:#d64545;background:#fde8e8}
+.opt.locked{cursor:default}
+.ex{margin-top:14px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.ex p{margin:0;padding:8px 10px;border-radius:4px;background:#f4ecd9}
+.ex p.right{background:#e3f7ee}
+.verdict{font-family:var(--f-head);font-size:22px}
+.verdict.ok{color:#1f9d6c}.verdict.no{color:#c73a3a}
+.keyline{margin-top:4px;padding:8px 10px;border-left:4px solid #e0a800;background:#fff7d6;font-weight:700;font-size:14px}
+.dots{display:flex;flex-wrap:wrap;gap:3px;margin-top:8px}
+.dots i{width:9px;height:9px;border-radius:2px;background:#3a3350}
+.dots i.ok{background:var(--ok)}.dots i.no{background:var(--no)}.dots i.now{outline:2px solid var(--gold)}
+.result{text-align:center;padding:10px 0}
+.big{font-family:var(--f-head);font-size:52px;color:var(--gold);font-variant-numeric:tabular-nums}
+.note{color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){.hero.walk,.hero.cheer{animation:none}}
+.ex .qk{background:#fff;border:1px dashed #d9c9a0;border-radius:10px;padding:10px 12px;margin:0 0 10px;line-height:1.6}.ex .qk b{color:#8a6a1a;margin-right:6px}.ex .ck{display:inline-block;margin-bottom:2px;color:#3a2f1e}
+</style>
+
+<div class="stage" id="stage">
+  <div class="rank"><span class="ttl" id="rankName">멸치</span><button class="nick" id="nick" title="닉네임 바꾸기"></button><span class="pips" id="rankSub" role="img"></span></div>
+  <button class="homebtn" id="homeBtn">메인</button>
+  <div class="say" id="say"></div>
+  <div class="hero" id="hero" role="img" aria-label="내 캐릭터"></div>
+</div>
+<main class="wrap" id="main"></main>
+
+<script src="data.js"></script>
+<script src="data_saeng.js"></script>
+<script src="data_saeng1.js"></script>
+<script>
+// three exams share one app: NASM-CPT and 생활스포츠지도사 2급·1급 필기. Each keeps its own record and data file, so each can be sold on its own; switching reloads the page.
+const EXAM = (() => { try { return localStorage.getItem("gwanjang-exam"); } catch (e) { return null; } })();
+// one nickname for the person, shared by all three exams (the title next to it is the current exam's rank)
+let NICK = (() => { try { return localStorage.getItem("melchi-nick") || ""; } catch (e) { return ""; } })();
+const S1 = EXAM === "saeng1";   // 생활스포츠지도사 1급: 4 required subjects
+const SAENG = EXAM === "saeng" || S1;   // both 생체 exams: subjects, 과락
+const GRADE = S1 ? "1급" : "2급";
+const NSUB = S1 ? 4 : 5;   // subjects taken in the real exam
+const DATA = (S1 ? window.SAENG1 : SAENG ? window.SAENG : window.APP) || {chapters: [], final: []};
+const CH = DATA.chapters;
+const U = SAENG ? "과목" : "장";
+const lab = n => SAENG ? CH.find(c => c.n === n).ko : `${n}장`;   // how a chapter is named in buttons and headings
+const wtxt = c => S1 ? "실제 시험에서 20문항 · 4과목 모두 필수" : SAENG ? "실제 시험에서 20문항 · 7과목 중 5과목 선택" : `실제 시험 120문항 중 약 ${nq(c)}문항 (${c.w}%)`;
+const nq = c => Math.round(c.w * 1.2);   // NASM 공식 120문항을 영역 비율로 나눈 수 (15/15/16/20/24/10% → 18/18/19/24/29/12)
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const KEY = S1 ? "saeng1-license-v1" : SAENG ? "saeng2-license-v1" : "gwanjang-license-v2";
+const fresh = () => ({read: {}, ans: {}, exam: {}});
+let S; try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { S = fresh(); }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+// a damaged or very old record must never leave a blank screen: every field gets the right type back
+const isObj = v => v && typeof v === "object" && !Array.isArray(v);
+for (const k of ["read", "ans", "exam", "order", "run", "star", "miss", "days", "fseen"]) if (!isObj(S[k])) S[k] = {};
+if (S.final && !(typeof S.final.best === "number")) delete S.final;
+// order: practice {"p1": {q: [ids in shuffled order], o: {id: "cadb"}}}; run: attempts in progress {"e1": {q, o, ans, i}, final: {q, o, ans, i, rem}}
+for (const [k, r] of Object.entries(S.run)) if (!isObj(r) || !Array.isArray(r.q) || !isObj(r.o) || !isObj(r.ans)) delete S.run[k];
+for (const [k, r] of Object.entries(S.order)) if (!isObj(r) || !Array.isArray(r.q) || !isObj(r.o)) delete S.order[k];
+const BY_ID = Object.fromEntries(CH.flatMap(c => c.practice.concat(c.exam)).concat(DATA.final || []).map(q => [q.id, q]));
+for (const [k, r] of Object.entries(S.run)) if (r.q.some(id => !BY_ID[id])) delete S.run[k];   // saved attempt names questions a content update removed
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const mkOrder = qs => ({q: shuffle(qs.map(q => q.id)), o: Object.fromEntries(qs.map(q => [q.id, shuffle([..."abcd"]).join("")]))});
+S.star = S.star || {};       // starred question ids
+S.miss = S.miss || {};       // wrong-answer notebook: every question answered wrong anywhere, until answered right again
+S.days = S.days || {};       // dates studied, for the stats page
+if (!S.missInit) { CH.forEach(c => c.practice.forEach(q => { if (S.ans[q.id] && S.ans[q.id] !== q.ans) S.miss[q.id] = 1; })); S.missInit = true; }
+const today = () => new Date().toLocaleDateString("sv");   // YYYY-MM-DD in local time
+const record = (q, id) => { if (id === q.ans) delete S.miss[q.id]; else S.miss[q.id] = 1; S.days[today()] = 1; };
+const wrongIds = () => Object.keys(S.miss).filter(id => BY_ID[id]);
+const applyFont = () => document.documentElement.style.setProperty("--zoom", {s: .92, m: 1, l: 1.12, xl: 1.25}[S.font || "m"]);
+applyFont();
+let DL = null;   // the Claude viewer's save-a-file capability, when the page runs there; elsewhere a normal download is used
+try { window.claude && window.claude.use && window.claude.use("downloads").then(d => { DL = d; }, () => {}); } catch (err) {}
+const PASS = 0.8;   // chapter exam pass mark, kept above the real pass line
+// 쿠팡 파트너스 위젯 주소(https://ads-partners.coupang.com/widgets.html?id=...&trackingCode=...). Empty = no ad anywhere. Shown only at the bottom of the home screen, never while studying.
+const AD = "https://ads-partners.coupang.com/widgets.html?id=1062236&template=carousel&trackingCode=AF9783779&subId=&width=680&height=120&tsource=";
+
+/* ---------- rank ladder: grows with achievements, not with any one exam ---------- */
+/* each rank talks differently: worn out and unsure at the bottom, brighter and more professional with every step up.
+   lines: idle talk while walking · good/bad: reaction to a right/wrong answer · pass/fail: after a chapter exam or the mock */
+const RANKS = [
+  {name: "멸치", sprite: 0,
+   lines: ["헉헉… 계단만 올라도 숨차…", "덤벨이 나보다 무거워 보여…", "근방추? 그게 뭐였더라…", "난닝구가 헐렁해…", "운동은… 내일부터…?",
+           "쪼리 신고 스쿼트 되나…", "지하실 전구가 또 깜빡인다…", "오늘은 핵심 내용만이라도 읽자…", "120문제, 환산 점수 70점이면 붙는대…",
+           "근육통은 왜 이틀 뒤에 오지…", "거울 보기가 무서워…", "틀려도 해설 보면 되지 뭐…", "하루 한 파트만 해 보자…", "멸치도 언젠간 커지겠지…?"],
+   good: ["헉… 맞았다?!", "운이 좋았나…", "근육이 1g 붙었다…", "오, 나도 할 수 있네"],
+   bad: ["힝…", "역시 어렵다…", "해설 끝까지 읽자…", "멸치는 포기 안 해…"],
+   pass: "헉헉… 통과다… 진짜로?!", fail: "힝… 해설 보고 다시 해 보자…"},
+  {name: "헬린이", sprite: 1,
+   lines: ["운동화부터 장만했다!", "근방추는 길이, 골지건기관은 장력", "단백질·탄수화물 1g은 4kcal, 지방은 9kcal", "물은 남자 3.7L, 여자 2.7L",
+           "10초 전력질주는 ATP-PC 시스템", "운동 단위는 한번 켜지면 전부 다 수축해", "단백질 권장량은 체중 1kg당 0.8g", "근육통 있어도 오늘은 출석!",
+           "아직 거울 앞은 좀 쑥스럽다", "보기 4개를 다 설명할 수 있어야 해", "인대는 뼈와 뼈, 힘줄은 근육과 뼈", "1장 통과! 기초는 잡았다"],
+   good: ["오 맞았다!", "이건 알지!", "기초가 잡혀 간다", "해설이랑 똑같이 생각했어"],
+   bad: ["아 헷갈렸다", "해설 보고 다시!", "헬린이니까 괜찮아", "이건 노트에 적어 둔다"],
+   pass: "통과! 조금씩 감이 온다", fail: "아깝다, 해설 보고 바로 다시!"},
+  {name: "운동 마니아", sprite: 2,
+   lines: ["동네 헬스장으로 옮겼다! 햇빛 좋다", "과활성은 짧고 뻣뻣, 저활성은 길고 약해", "무릎이 안으로 모이면 외반슬 무릎!", "프로그램은 평가부터 하고 짜는 거야",
+           "목표는 SMART하게: 구체적, 측정 가능하게", "변화 단계: 고려 전, 고려, 준비, 실행, 유지", "못 하겠다는 회원에겐 공감부터", "근육 이름이 술술 나온다",
+           "오늘은 근육 말고 지식 펌핑", "보기는 끝까지 읽는 습관!", "상황 문제는 '내가 트레이너라면?'"],
+   good: ["나 좀 하는데?", "이제 감이 온다", "펌핑되는 느낌!", "함정 피했다!"],
+   bad: ["앗, 함정에 걸렸다", "보기를 끝까지 볼걸", "이건 꼭 외운다", "지금 틀리는 게 이득이야"],
+   pass: "통과! 이 기세로 다음 장 간다", fail: "괜찮아, 틀린 문제가 곧 점수야"},
+  {name: "몸짱", sprite: 3,
+   lines: ["거울 보는 게 즐거워졌다", "허리가 과하게 휘면 엉덩허리근이 짧아진 거야", "자가근막이완은 아픈 곳에서 30초 이상", "운동 전엔 PAR-Q+로 건강부터 확인",
+           "러닝머신도 들어왔다, 오늘은 유산소!", "회원님 자세가 눈에 들어오기 시작했다", "가벼운 무게로 자세부터 잡자", "근력도 지식도 쑥쑥 크는 중",
+           "네 장 통과! 두 장만 더", "심폐 운동은 강도 구간을 나눠서", "설명할 수 있으면 진짜 아는 거야"],
+   good: ["가볍게 정답!", "이 정도는 워밍업", "근육도 지식도 쑥쑥", "역시 몸짱은 달라"],
+   bad: ["방심했다…", "몸짱도 실수는 해", "한 세트 더!", "근거 다시 확인!"],
+   pass: "통과! 몸도 머리도 단단해졌다", fail: "한 세트 더! 약한 부분만 다시 보자"},
+  {name: "예비 트레이너", sprite: 4,
+   lines: ["회원님, 오늘 컨디션은 어떠세요?", "진단은 의사 선생님께, 우리는 운동 지도!", "최대 심박수는 208 − 0.7 × 나이", "OPT는 안정화 → 근력 → 파워 순서",
+           "누가 쓰러지면 현장 안전부터 확인", "자격증엔 CPR/AED 수료증이 꼭 필요해", "자격 유지는 2년마다 보수교육 2.0", "고객 건강 정보는 동의 없이 말하지 않기",
+           "럭셔리 헬스장 입성! 대리석 바닥 미끄럽다", "이제 최종 모의고사만 남았다", "70점 합격이라고 방심 금지"],
+   good: ["회원님께 설명할 수 있겠어", "합격이 보인다!", "정확해!", "근거까지 완벽"],
+   bad: ["시험장에선 안 틀린다", "근거를 다시 확인하자", "이것까지 잡으면 합격", "실수는 지금 다 해 두자"],
+   pass: "좋아, 실전 감각 완성!", fail: "약한 영역만 채우면 합격이야"},
+  {name: "트레이너", sprite: 5,
+   lines: ["회원님, 자세 한번 봐 드릴게요!", "운동 전에 건강 설문부터 할게요", "식단 처방은 영양사 선생님 영역이에요", "통증이 있으시면 병원 진료부터 권해 드려요",
+           "목표는 작게 나눠서 하나씩 이뤄요", "꾸준함이 최고의 프로그램이에요", "오늘도 한 명 더 건강하게!", "샹들리에 아래서 데드리프트 한 세트",
+           "근육도 자격증도 다 내 거다", "이제 진짜 시험 날짜만 잡으면 돼!", "멸치 시절이 있었기에 지금이 있다"],
+   good: ["완벽하다!!", "힘이 넘친다!", "이게 트레이너지", "회원님도 맞히실 거예요"],
+   bad: ["트레이너도 복습은 한다", "바로 다시 짚고 가자", "다신 안 틀린다", "좋은 문제였어"],
+   pass: "합격! 진짜 시험도 이대로!", fail: "트레이너도 복습은 한다, 다시!"},
+];
+// 생활스포츠지도사: same faces and gyms, lines about its seven subjects; 1·2·3·5 subjects passed, then the mock
+const RANKS_S = [
+  {name: "멸치", sprite: 0,
+   lines: ["헉헉… 계단만 올라도 숨차…", "과목이 일곱 개나 돼…?", "다섯 과목만 고르면 된대…", "체육사 연도는 언제 다 외우지…", "운동은… 내일부터…?",
+           "지하실 전구가 또 깜빡인다…", "오늘은 핵심 내용만이라도 읽자…", "평균 60점, 과목마다 40점 넘으면 붙는대…", "과락만은 피하자…",
+           "근육통은 왜 이틀 뒤에 오지…", "틀려도 해설 보면 되지 뭐…", "하루 한 과목만 해 보자…", "멸치도 언젠간 커지겠지…?"],
+   good: ["헉… 맞았다?!", "운이 좋았나…", "근육이 1g 붙었다…", "오, 나도 할 수 있네"],
+   bad: ["힝…", "역시 어렵다…", "해설 끝까지 읽자…", "멸치는 포기 안 해…"],
+   pass: "헉헉… 통과다… 진짜로?!", fail: "힝… 해설 보고 다시 해 보자…"},
+  {name: "헬린이", sprite: 1,
+   lines: ["운동화부터 장만했다!", "ATP-PC는 10초 안팎의 전력 운동", "지근은 오래, 속근은 세고 빠르게", "과부하, 점진성, 특이성, 개별성, 가역성",
+           "1과목 통과! 기초는 잡았다", "보기 4개를 다 설명할 수 있어야 해", "근육통 있어도 오늘은 출석!", "아직 거울 앞은 좀 쑥스럽다",
+           "피츠와 포스너: 인지, 연합, 자동화 단계", "외우기 전에 뜻부터 이해하기"],
+   good: ["오 맞았다!", "이건 알지!", "기초가 잡혀 간다", "해설이랑 똑같이 생각했어"],
+   bad: ["아 헷갈렸다", "해설 보고 다시!", "헬린이니까 괜찮아", "이건 노트에 적어 둔다"],
+   pass: "통과! 조금씩 감이 온다", fail: "아깝다, 해설 보고 바로 다시!"},
+  {name: "운동 마니아", sprite: 2,
+   lines: ["동네 헬스장으로 옮겼다! 햇빛 좋다", "모스턴 스타일은 A부터 K까지", "구성적 규칙은 경기를 만들고, 규제적 규칙은 다듬어", "1962년 국민체육진흥법 제정",
+           "자기효능감은 성취 경험이 가장 강해", "3종 지레는 힘점이 가운데!", "칸트는 의무, 벤담은 쾌락의 양", "근육 이름보다 원리가 먼저",
+           "오늘은 근육 말고 지식 펌핑", "보기는 끝까지 읽는 습관!"],
+   good: ["나 좀 하는데?", "이제 감이 온다", "펌핑되는 느낌!", "함정 피했다!"],
+   bad: ["앗, 함정에 걸렸다", "보기를 끝까지 볼걸", "이건 꼭 외운다", "지금 틀리는 게 이득이야"],
+   pass: "통과! 이 기세로 다음 과목 간다", fail: "괜찮아, 틀린 문제가 곧 점수야"},
+  {name: "몸짱", sprite: 3,
+   lines: ["거울 보는 게 즐거워졌다", "머튼의 아노미: 동조, 혁신, 의례주의, 도피주의, 반역", "충격량은 힘 곱하기 시간", "무예도보통지는 정조 때 24기",
+           "러닝머신도 들어왔다, 오늘은 유산소!", "스포츠교육 모형은 시즌처럼 운영해", "세 과목 통과! 두 과목만 더", "근력도 지식도 쑥쑥 크는 중",
+           "설명할 수 있으면 진짜 아는 거야", "역U 가설: 각성은 적당할 때 최고"],
+   good: ["가볍게 정답!", "이 정도는 워밍업", "근육도 지식도 쑥쑥", "역시 몸짱은 달라"],
+   bad: ["방심했다…", "몸짱도 실수는 해", "한 세트 더!", "근거 다시 확인!"],
+   pass: "통과! 몸도 머리도 단단해졌다", fail: "한 세트 더! 약한 부분만 다시 보자"},
+  {name: "예비 지도사", sprite: 4,
+   lines: ["회원님, 오늘 컨디션은 어떠세요?", "다섯 과목 통과! 이제 모의고사다", "과락 없이 평균 60점 넘기기", "도핑은 몰랐어도 선수 책임",
+           "럭셔리 헬스장 입성! 대리석 바닥 미끄럽다", "운동 전엔 안전 점검부터", "모두가 즐기는 생활체육이 목표", "실전처럼 시간 재고 풀자"],
+   good: ["회원님께 설명할 수 있겠어", "합격이 보인다!", "정확해!", "근거까지 완벽"],
+   bad: ["시험장에선 안 틀린다", "근거를 다시 확인하자", "이것까지 잡으면 합격", "실수는 지금 다 해 두자"],
+   pass: "좋아, 실전 감각 완성!", fail: "약한 과목만 채우면 합격이야"},
+  {name: "생활스포츠지도사", sprite: 5,
+   lines: ["회원님, 자세 한번 봐 드릴게요!", "오늘은 동호회 수업이 세 개!", "꾸준함이 최고의 프로그램이에요", "통증이 있으시면 병원 진료부터 권해 드려요",
+           "오늘도 한 명 더 건강하게!", "샹들리에 아래서 데드리프트 한 세트", "필기 다음은 실기와 구술이다!", "멸치 시절이 있었기에 지금이 있다"],
+   good: ["완벽하다!!", "힘이 넘친다!", "이게 지도사지", "회원님도 맞히실 거예요"],
+   bad: ["지도사도 복습은 한다", "바로 다시 짚고 가자", "다신 안 틀린다", "좋은 문제였어"],
+   pass: "합격! 진짜 시험도 이대로!", fail: "지도사도 복습은 한다, 다시!"},
+];
+const RANKS_S1 = [
+  {name: "멸치", sprite: 0,
+   lines: ["2급은 땄는데 1급은 또 다르네…", "네 과목 다 필수라고…?", "측정평가론에 계산이 나온대…", "RICE가 뭐였더라…", "운동은… 내일부터…?",
+           "지하실 전구가 또 깜빡인다…", "오늘은 핵심 내용만이라도 읽자…", "과목마다 40점, 평균 60점…", "과락만은 피하자…",
+           "발목 삐끗하면 얼음부터…?", "틀려도 해설 보면 되지 뭐…", "하루 한 과목만 해 보자…", "멸치도 언젠간 커지겠지…?"],
+   good: ["헉… 맞았다?!", "운이 좋았나…", "근육이 1g 붙었다…", "오, 나도 할 수 있네"],
+   bad: ["힝…", "역시 어렵다…", "해설 끝까지 읽자…", "멸치는 포기 안 해…"],
+   pass: "헉헉… 통과다… 진짜로?!", fail: "힝… 해설 보고 다시 해 보자…"},
+  {name: "헬린이", sprite: 1,
+   lines: ["운동화부터 장만했다!", "급성 손상엔 보호, 휴식, 얼음, 압박, 올림", "신뢰도는 일관성, 타당도는 재려는 걸 재는가", "초과 회복 전에 또 하면 과훈련",
+           "1과목 통과! 기초는 잡았다", "보기 4개를 다 설명할 수 있어야 해", "근육통 있어도 오늘은 출석!", "아직 거울 앞은 좀 쑥스럽다",
+           "표준편차는 흩어진 정도", "외우기 전에 뜻부터 이해하기"],
+   good: ["오 맞았다!", "이건 알지!", "기초가 잡혀 간다", "해설이랑 똑같이 생각했어"],
+   bad: ["아 헷갈렸다", "해설 보고 다시!", "헬린이니까 괜찮아", "이건 노트에 적어 둔다"],
+   pass: "통과! 조금씩 감이 온다", fail: "아깝다, 해설 보고 바로 다시!"},
+  {name: "운동 마니아", sprite: 2,
+   lines: ["동네 헬스장으로 옮겼다! 햇빛 좋다", "주기화: 준비기, 시합기, 전환기", "건강 신념 모델: 위협을 느껴야 움직인다", "전방십자인대는 착지와 방향 전환에 약해",
+           "규준 지향은 비교, 준거 지향은 기준", "오늘은 근육 말고 지식 펌핑", "건강증진은 개인과 환경을 함께 바꾸는 것", "보기는 끝까지 읽는 습관!"],
+   good: ["나 좀 하는데?", "이제 감이 온다", "펌핑되는 느낌!", "함정 피했다!"],
+   bad: ["앗, 함정에 걸렸다", "보기를 끝까지 볼걸", "이건 꼭 외운다", "지금 틀리는 게 이득이야"],
+   pass: "통과! 이 기세로 다음 과목 간다", fail: "괜찮아, 틀린 문제가 곧 점수야"},
+  {name: "몸짱", sprite: 3,
+   lines: ["거울 보는 게 즐거워졌다", "세 과목 통과! 한 과목만 더", "상관계수는 -1에서 1 사이", "뇌진탕이 의심되면 그날은 복귀 금지",
+           "러닝머신도 들어왔다, 오늘은 유산소!", "1RM 추정도 문제없다", "근력도 지식도 쑥쑥 크는 중", "설명할 수 있으면 진짜 아는 거야"],
+   good: ["가볍게 정답!", "이 정도는 워밍업", "근육도 지식도 쑥쑥", "역시 몸짱은 달라"],
+   bad: ["방심했다…", "몸짱도 실수는 해", "한 세트 더!", "근거 다시 확인!"],
+   pass: "통과! 몸도 머리도 단단해졌다", fail: "한 세트 더! 약한 부분만 다시 보자"},
+  {name: "예비 1급 지도사", sprite: 4,
+   lines: ["회원님, 오늘 컨디션은 어떠세요?", "네 과목 통과! 이제 모의고사다", "과락 없이 평균 60점 넘기기", "부상 예방이 최고의 프로그램",
+           "럭셔리 헬스장 입성! 대리석 바닥 미끄럽다", "운동 전엔 안전 점검부터", "후배 지도사도 이끌 수 있게", "실전처럼 시간 재고 풀자"],
+   good: ["회원님께 설명할 수 있겠어", "합격이 보인다!", "정확해!", "근거까지 완벽"],
+   bad: ["시험장에선 안 틀린다", "근거를 다시 확인하자", "이것까지 잡으면 합격", "실수는 지금 다 해 두자"],
+   pass: "좋아, 실전 감각 완성!", fail: "약한 과목만 채우면 합격이야"},
+  {name: "1급 생활스포츠지도사", sprite: 5,
+   lines: ["회원님, 자세 한번 봐 드릴게요!", "오늘은 지도사 교육도 맡았다!", "꾸준함이 최고의 프로그램이에요", "통증이 있으시면 병원 진료부터 권해 드려요",
+           "오늘도 한 명 더 건강하게!", "샹들리에 아래서 데드리프트 한 세트", "필기 다음은 실기와 구술이다!", "멸치 시절이 있었기에 지금이 있다"],
+   good: ["완벽하다!!", "힘이 넘친다!", "이게 1급이지", "회원님도 맞히실 거예요"],
+   bad: ["1급도 복습은 한다", "바로 다시 짚고 가자", "다신 안 틀린다", "좋은 문제였어"],
+   pass: "합격! 진짜 시험도 이대로!", fail: "1급도 복습은 한다, 다시!"},
+];
+const RK = S1 ? RANKS_S1 : SAENG ? RANKS_S : RANKS;
+const passedCount = () => CH.filter(c => S.exam[c.n] && S.exam[c.n].passed).length;
+const rankIdx = () => S.finalPassed ? 5 : passedCount() >= (SAENG ? NSUB : 6) ? 4 : passedCount() >= (SAENG ? 3 : 4) ? 3 : passedCount() >= 2 ? 2 : passedCount() >= 1 ? 1 : 0;
+const rank = () => RK[rankIdx()];
+
+/* ---------- the stage: the character walks, pauses, talks ---------- */
+const hero = $("#hero"), say = $("#say"), stage = $("#stage");
+let x = 40, dir = 1, walking = false, pauseUntil = 0, sayTimer = 0;
+function applySprite() { const s = rank().sprite, g = S.gender === "f" ? "f" : "s"; stage.style.backgroundImage = `url(img/bg${s}.png)`; hero.style.setProperty("--front", `url(img/hero_${g}${s}.png)`); hero.style.setProperty("--walk", `url(img/walk_${g}${s}.png)`); document.querySelectorAll(".sex button").forEach(b => b.classList.toggle("on", b.dataset.g === (S.gender || "m"))); $("#rankName").textContent = rank().name; $("#nick").textContent = NICK || "닉네임"; const need = SAENG ? NSUB : CH.length, pc = Math.min(passedCount(), need), pp = $("#rankSub"); pp.setAttribute("aria-label", SAENG && !S1 ? `시험 볼 ${need}과목 중 ${pc}과목 통과` : `${need}개 ${U} 중 ${pc}개 통과`); pp.title = pp.getAttribute("aria-label"); pp.innerHTML = `<span>${Array.from({length: need}, (_, i) => `<i class="${i < pc ? "on" : ""}"></i>`).join("")}</span><em>${pc}/${need}</em>`; }
+document.querySelectorAll(".sex button").forEach(b => b.onclick = () => { S.gender = b.dataset.g; save(); applySprite(); });
+$("#homeBtn").onclick = () => {
+  clearInterval(finalTimer); chooseExam(); window.scrollTo(0, 0);   // attempts are saved as you go, so leaving loses nothing
+};
+function talk(text, ms = 2600) {
+  say.textContent = text; say.style.bottom = ""; say.classList.add("on"); lastTalk = performance.now();
+  // never cover the top bar (rank, 남/여, 메인) on short screens: slide the bubble down over the character instead
+  const top = Math.max($(".rank").getBoundingClientRect().bottom, $("#homeBtn").getBoundingClientRect().bottom) + 4, r = say.getBoundingClientRect();
+  if (r.top < top) say.style.bottom = (parseFloat(getComputedStyle(say).bottom) - (top - r.top)) + "px";
+  clearTimeout(sayTimer); sayTimer = setTimeout(() => say.classList.remove("on"), ms);
+}
+/* calm walking: speed in pixels per second (same on 60 Hz and 120 Hz screens), a walk lasts several seconds,
+   a stop lasts a few seconds, and idle talk comes at most every ~10 s */
+const SPEED = 30, STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let last = 0, walkUntil = 0, lastTalk = 0;
+pauseUntil = performance.now() + 1500;
+function tick(t) {
+  const w = stage.clientWidth, dt = Math.min(0.05, ((t - (last || t)) / 1000)); last = t;
+  if (walking) {
+    x += dir * SPEED * dt;
+    if (x > w - 56) { x = w - 56; dir = -1; }
+    if (x < 52) { x = 52; dir = 1; }
+    if (t > walkUntil) {   // stop, face the viewer, maybe say something
+      walking = false; hero.classList.remove("walk"); hero.style.backgroundPosition = "0 0";
+      pauseUntil = t + 2500 + Math.random() * 3000;
+      if (t - lastTalk > 10000 && Math.random() < 0.6) talk(pick(rank().lines));
+    }
+  } else if (t > pauseUntil && !STILL) {
+    walking = true; hero.classList.add("walk");
+    walkUntil = t + 5000 + Math.random() * 5000;
+    if (Math.random() < 0.5) dir = -dir;
+  }
+  hero.style.left = (x - 48) + "px";
+  const face = walking ? dir : 1;   // side view mirrors to walk left; standing still faces the viewer
+  hero.style.setProperty("--dir", face);
+  hero.style.transform = `scaleX(${face})`;
+  const half = say.offsetWidth / 2 + 8;   // keep the bubble on screen near the edges
+  const cx = Math.min(Math.max(x, half), w - half);
+  say.style.left = cx + "px";
+  say.style.setProperty("--tail", `calc(50% + ${x - cx}px)`);   // tail still points at the character
+  requestAnimationFrame(tick);
+}
+let lastLine = "";
+const pick = a => { let s; do s = a[Math.floor(Math.random() * a.length)]; while (s === lastLine && a.length > 1); return lastLine = s; };   // never the same line twice in a row
+function react(ok) {
+  talk(pick(ok ? rank().good : rank().bad), 1600);
+  if (ok) { hero.classList.remove("cheer"); void hero.offsetWidth; hero.classList.add("cheer"); }
+}
+
+/* ---------- views ---------- */
+/* preface: what the exam is and how to study with this app; shown once before the chapter list */
+function introSaeng() {
+  $("#main").innerHTML = `<div class="stack"><article class="sheet">
+    <h1>시작하기 전에</h1>
+    <p>이 앱은 <b>생활스포츠지도사 ${GRADE} 필기시험</b> 합격을 목표로 만든 공부 코스예요. 과목마다 핵심 정리, 문제로 익히기, 실전 문제 순서로 따라오면 돼요.</p>
+    <blockquote><p>이 앱은 개인이 만든 학습 앱이에요. 문화체육관광부나 국민체육진흥공단의 공식 앱이 아니고, 어떤 제휴 관계도 없어요. 문제는 실제 기출문제가 아니라 시험 범위에 맞춰 새로 만든 연습 문제예요. 합격을 보장하지 않고, 운동·건강 내용은 공부용일 뿐 의료 조언이 아니에요.</p></blockquote>
+    <h2>어떤 시험인가요?</h2>
+    <ul>
+      <li>생활체육 현장에서 사람들에게 운동을 가르치는 국가자격이에요. 필기에 붙으면 실기·구술시험과 연수를 거쳐 자격을 받아요.</li>
+      ${S1 ? `<li>1급은 2급 자격을 가진 뒤 정해진 경력을 쌓으면 응시할 수 있는 상위 자격이에요. 응시 자격은 공식 공고에서 꼭 확인해요.</li>` : ""}
+      <li>필기는 ${S1 ? "<b>네 과목을 모두</b>" : "<b>일곱 과목 중 다섯 과목을 골라서</b>"} 봐요. 과목마다 20문항, 보기 4개 중 하나를 고르는 객관식이에요.</li>
+      <li><b>모든 과목 40점 이상, 그리고 평균 60점 이상</b>이어야 합격이에요. 평균이 높아도 한 과목이 40점 아래면 떨어져요(과락).</li>
+      <li>시험 날짜, 접수 방법 같은 세부 내용은 해마다 바뀔 수 있으니 공식 공고에서 꼭 확인해요.</li>
+    </ul>
+    <h2>${S1 ? "네" : "일곱"} 과목</h2>
+    <div class="tw"><table><thead><tr><th>과목</th><th>무엇을 배우나요</th></tr></thead><tbody>${CH.map(c => `<tr><td>${esc(c.ko)}</td><td>${esc(c.en)}</td></tr>`).join("")}</tbody></table></div>
+    <h2>어떻게 공부하면 되나요?</h2>
+    <ol>
+      ${S1 ? `<li><b>네 과목 모두 필수예요.</b> 계산이 나오는 과목(체육측정평가론)과 외울 것이 많은 과목(운동상해, 건강교육론)이 섞여 있어요. 한 과목이라도 40점 아래면 떨어지니 약한 과목을 남기지 마세요.</li>` : `<li><b>과목 고르기부터.</b> 외울 것이 많은 과목(한국체육사)과 원리를 이해해야 하는 과목(운동생리학, 운동역학)이 있어요. 핵심 내용을 한 번씩 읽어 보고 자신 있는 다섯 과목을 골라요.</li>`}
+      <li><b>과목마다 3단계</b>: 핵심 정리 읽기 → 문제로 익히기(풀면 바로 해설) → 실전 문제(80점 넘으면 통과).</li>
+      <li><b>보기 4개를 다 설명할 수 있을 때 넘어가요.</b> 이론과 학자 이름을 짝지어 묻는 문제가 많아서, 오답 보기가 누구의 이론인지까지 알아 두면 점수가 잘 올라요.</li>
+      <li><b>틀리는 게 공부예요.</b> 틀린 문제는 오답 노트에 모이고, 다시 맞히면 빠져요.</li>
+      <li><b>푼 문제는 자동으로 저장돼요.</b> 단계마다 있는 <b>초기화</b>를 누르면 문제 순서와 보기 순서를 새로 섞어 처음부터 다시 풀 수 있어요.</li>
+      <li>${S1 ? "네 과목을" : "고른 다섯 과목을"} 통과하면 <b>최종 모의고사</b>를 봐요. 과락 없이 평균 70점 이상이 꾸준히 나오면 실제 시험도 해볼 만해요.</li>
+    </ol>
+  </article><button class="btn" id="go">좋아요, 시작할게요</button></div>`;
+  $("#go").onclick = () => { S.introSeen = true; save(); home(); };
+  window.scrollTo(0, 0);
+}
+function intro() {
+  if (SAENG) return introSaeng();
+  const rows = CH.map(c => `<tr><td>${c.n}장</td><td>${esc(c.ko)}</td><td>${c.w}%</td><td>약 ${nq(c)}문항</td></tr>`).join("");
+  $("#main").innerHTML = `<div class="stack"><article class="sheet">
+    <h1>시작하기 전에</h1>
+    <p>이 앱은 미국 NASM 퍼스널 트레이너 자격(NASM-CPT 7판) 시험 <b>합격을 목표로</b> 만든 공부 코스예요. 순서대로 따라오면 시험 범위를 빠짐없이 한 번씩 공부하게 돼요.</p>
+    <blockquote><p>이 앱은 개인이 만든 학습 앱이에요. NASM(National Academy of Sports Medicine)이나 KFTA의 공식 앱이 아니고, 어떤 제휴 관계도 없어요. 문제는 실제 시험 문제가 아니라 시험 범위에 맞춰 새로 만든 연습 문제예요. 합격을 보장하지 않고, 운동·건강 내용은 공부용일 뿐 의료 조언이 아니에요.</p></blockquote>
+    <h2>어떤 시험인가요?</h2>
+    <ul>
+      <li>미국 NASM(National Academy of Sports Medicine)이 주는 퍼스널 트레이너 자격증이에요. 헬스장에서 회원을 평가하고 운동 프로그램을 짜고 지도할 수 있는지 확인해요.</li>
+      <li>NASM 공식 안내 기준 <b>120문항, 2시간</b>, 보기 4개 중 하나를 고르는 객관식이에요. 시험은 감독관이 있는 시험장이나 원격 감독으로 치러요.</li>
+      <li>합격선은 <b>환산 점수(scaled score) 70점</b>이에요. 맞힌 비율 70%와 꼭 같지는 않아요. 이 앱의 모의고사 점수는 맞힌 비율(원점수)이라 참고용이에요.</li>
+      <li>국내 접수처, 한글 시험 여부, 시험장 같은 세부 사항은 바뀔 수 있으니 접수할 때 공식 안내를 꼭 확인하세요.</li>
+      <li>시험 보기 전에 <b>CPR/AED(심폐소생술·자동제세동기) 수료증</b>을 내야 해요.</li>      <li>합격 후엔 <b>2년마다 보수교육 2.0 CEU</b>로 자격을 유지해요.</li>
+    </ul>
+    <h2>어디서 몇 문제 나오나요?</h2>
+    <p>NASM이 공식으로 정한 비율이에요. 이 앱의 1~6장이 이 여섯 영역과 똑같이 나뉘어 있어요.</p>
+    <div class="tw"><table><thead><tr><th></th><th>영역</th><th>비중</th><th>120문항 중</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <h2>앞으로 우리의 자세</h2>
+    <ol>
+      <li><b>목표는 게임 클리어가 아니라 합격이에요.</b> 캐릭터가 크는 건 덤이에요. 점수보다 '진짜 알고 맞혔나'를 기준으로 삼아요.</li>
+      <li><b>틀리는 게 공부예요.</b> 여기서 틀린 문제는 시험장에서 안 틀릴 문제예요. 틀리면 아쉬워하지 말고 해설을 끝까지 읽어요.</li>
+      <li><b>보기 4개를 다 설명할 수 있을 때 넘어가요.</b> 찍어서 맞힌 건 맞힌 게 아니에요. 정답이 왜 맞는지, 나머지 셋이 왜 틀린지 말할 수 있어야 해요.</li>
+      <li><b>트레이너의 눈으로 풀어요.</b> 상황 문제는 '내가 이 고객의 트레이너라면?'으로 생각해요. 답이 헷갈리면 <b>고객의 안전</b>과 <b>트레이너의 업무 범위(진단·처방은 안 함)</b>를 먼저 떠올려요.</li>
+      <li><b>조금씩, 매일.</b> 하루에 몰아서 하기보다 하루 한 파트라도 꾸준히 해요. 멸치도 하루아침에 트레이너가 되진 않아요.</li>
+      <li><b>실전은 실전처럼.</b> 실전 문제와 최종 모의고사는 해설을 미리 보지 말고, 시간을 의식하면서 진짜 시험처럼 풀어요.</li>
+    </ol>
+    <h2>어떻게 공부하면 되나요?</h2>
+    <ol>
+      <li><b>장마다 3단계</b>: 핵심 정리 읽기 → 문제로 익히기(풀면 바로 해설) → 실전 문제(80점 넘으면 통과).</li>
+      <li><b>★★★부터</b> 확실히 잡아요. 특히 자주 나오는 주제는 오버헤드 스쿼트에서 자세가 무너질 때 짧아진·약해진 근육, OPT 5단계의 세트·반복·템포, 변화 단계, 트레이너의 업무 범위예요.</li>
+      <li><b>외우기보다 상황 판단.</b> 시험은 '이 고객에게 트레이너는 무엇을 해야 하나'를 많이 물어요. 해설에서 오답이 왜 틀렸는지까지 읽어요.</li>
+      <li><b>시험 용어에 익숙해지기.</b> 국내 시험은 '큰볼기근', '넙다리근막긴장근'처럼 번역서 용어를 써요. 이 앱도 같은 용어를 써요.</li>
+      <li><b>푼 문제는 자동으로 저장돼요.</b> 중간에 나가도 이어서 풀 수 있고, 단계마다 있는 <b>초기화</b>를 누르면 문제 순서와 보기 순서를 새로 섞어 처음부터 다시 풀 수 있어요.</li>
+      <li><b>계산은 거의 안 나와요.</b> 숫자는 공식 한두 개(최대 심박수 등)와 기준값만 알면 돼요.</li>
+      <li>여섯 장을 모두 통과하면 <b>최종 모의고사</b>를 봐요. 여기서 꾸준히 80점 이상 나오면 실제 시험을 예약해도 좋아요.</li>
+    </ol>
+  </article><button class="btn" id="go">좋아요, 시작할게요</button></div>`;
+  $("#go").onclick = () => { S.introSeen = true; save(); home(); };
+  window.scrollTo(0, 0);
+}
+
+/* nickname: asked once on first visit, changeable by tapping the name in the top-left plate */
+const NICK_OK = v => /^[\p{L}\p{N}_ ]{1,10}$/u.test(v);
+function askNick(next) {
+  $("#main").innerHTML = `<div class="stack">
+    <div><div class="eyebrow">${NICK ? "닉네임 바꾸기" : "반가워요!"}</div><h1 class="title">닉네임을 정해 주세요</h1>
+    <p class="lead">왼쪽 위에 칭호와 함께 붙어요. 공부해서 승급하면 칭호가 바뀌어요. 나중에 이름을 누르면 바꿀 수 있어요.</p></div>
+    <div class="nickcard"><span class="ttl">${esc(rank().name)}</span><b id="nickPrev"></b></div>
+    <div class="gpick" role="group" aria-label="캐릭터 성별">${["m", "f"].map(g => `<button data-g="${g}" class="${(S.gender || "m") === g ? "on" : ""}"><i style="background-image:url(img/hero_${g === "f" ? "f" : "s"}${rank().sprite}.png)"></i>${g === "f" ? "여자" : "남자"}</button>`).join("")}</div>
+    <input class="nickin" id="nickIn" maxlength="10" placeholder="예: 멸치탈출" autocomplete="off" aria-label="닉네임">
+    <div class="nickmsg" id="nickMsg">한글·영문·숫자 1~10자</div>
+    <button class="btn" id="nickGo">이 이름으로 할게요</button>
+    ${NICK ? `<button class="btn ghost" id="nickBack">그대로 둘게요</button>` : ""}
+  </div>`;
+  const inp = $("#nickIn"), go = $("#nickGo"), msg = $("#nickMsg");
+  const upd = () => {
+    const v = inp.value.trim(), ok = NICK_OK(v);
+    $("#nickPrev").textContent = v || "닉네임"; go.disabled = !ok;
+    msg.textContent = !v || ok ? "한글·영문·숫자 1~10자" : "한글·영문·숫자만 쓸 수 있어요"; msg.classList.toggle("bad", !!v && !ok);
+  };
+  let gen = S.gender || "m";
+  document.querySelectorAll(".gpick button").forEach(b => b.onclick = () => { gen = b.dataset.g; document.querySelectorAll(".gpick button").forEach(x => x.classList.toggle("on", x === b)); S.gender = gen; applySprite(); });
+  inp.value = NICK; inp.oninput = upd; upd(); inp.focus();
+  const done = () => {
+    const v = inp.value.trim(); if (!NICK_OK(v)) return; NICK = v;
+    // the choice made here is the person's: give it to every exam's record (each exam keeps its own after that via the 남/여 switch)
+    try { localStorage.setItem("melchi-nick", v); for (const k of ["gwanjang-license-v2", "saeng2-license-v1", "saeng1-license-v1"]) { if (k === KEY) continue; const r = JSON.parse(localStorage.getItem(k) || "{}") || {}; r.gender = gen; localStorage.setItem(k, JSON.stringify(r)); } } catch (e) {}
+    S.gender = gen; save(); applySprite(); next(); talk(`${v}, 오늘도 한 문제씩!`, 2200);
+  };
+  go.onclick = done; inp.onkeydown = e => { if (e.key === "Enter") done(); };
+  const g0 = S.gender;
+  if (NICK) $("#nickBack").onclick = () => { S.gender = g0; applySprite(); next(); };
+  window.scrollTo(0, 0);
+}
+const start = () => !EXAM ? chooseExam() : S.introSeen ? home() : intro();
+$("#nick").onclick = () => askNick(start);
+
+function chooseExam() {
+  $("#main").innerHTML = `<div class="stack">
+    <div><div class="eyebrow">어떤 시험을 준비하나요?</div><h1 class="title">시험 고르기</h1>
+    <p class="lead">시험마다 공부 기록과 캐릭터가 따로 저장돼요. 위의 메인 버튼을 누르면 언제든 이 화면으로 와요.</p></div>
+    <button class="chap" data-x="saeng"><span class="no">2급</span><span><h3>생활스포츠지도사 2급 필기</h3><small>7과목 중 5과목 선택 · 과목당 20문항</small></span>${EXAM === "saeng" ? `<span class="pill done">공부 중</span>` : ""}</button>
+    <button class="chap" data-x="saeng1"><span class="no">1급</span><span><h3>생활스포츠지도사 1급 필기</h3><small>4과목 모두 필수 · 과목당 20문항</small></span>${S1 ? `<span class="pill done">공부 중</span>` : ""}</button>
+    <button class="chap" data-x="nasm"><span class="no">N</span><span><h3>NASM-CPT 퍼스널 트레이너</h3><small>6개 영역 · 120문항 · 2시간</small></span>${EXAM === "nasm" ? `<span class="pill done">공부 중</span>` : ""}</button>
+  </div>`;
+  document.querySelectorAll(".chap[data-x]").forEach(b => b.onclick = () => {
+    if (b.dataset.x === EXAM) return home();
+    try { localStorage.setItem("gwanjang-exam", b.dataset.x); } catch (e) {}
+    location.reload();
+  });
+  window.scrollTo(0, 0);
+}
+
+function home() {
+  const m = $("#main");
+  m.innerHTML = `<div class="stack">
+    ${SAENG ? `<div><div class="eyebrow">생활스포츠지도사 ${GRADE} 필기 대비 · ${S1 ? "4과목 모두 필수" : "7과목 중 5과목"} · 평균 60점, 과목별 40점 이상</div><h1 class="title">멸치에서 ${S1 ? "1급 지도사" : "지도사"}까지</h1>
+    <p class="lead">과목마다 핵심 정리를 읽고, 문제로 익히고, 실전 문제로 확인해요. ${S1 ? "네 과목을 모두" : "시험에서 고를 다섯 과목부터"} 끝낸 뒤 최종 모의고사를 봐요.</p></div>`
+    : `<div><div class="eyebrow">NASM-CPT 7판 대비 · 120문항 · 환산 점수 70점 합격</div><h1 class="title">멸치에서 트레이너까지</h1>
+    <p class="lead">장마다 핵심 정리를 읽고, 문제로 익히고, 실전 문제로 확인해요. 여섯 장을 모두 통과한 뒤 최종 모의고사로 실력을 확인해요.</p></div>`}
+    <button class="chap" id="intro"><span class="no">0</span><span><h3>머릿말 · 시작하기 전에</h3><small>어떤 시험인지, 앞으로 우리의 자세와 공부 방향</small></span><span class="pill go">읽기</span></button>
+    ${CH.map(c => {
+      const e = S.exam[c.n], solved = c.practice.filter(q => S.ans[q.id]).length;
+      const pct = c.ready ? Math.round(((S.read[c.n] ? 1 : 0) + solved / c.practice.length + (e && e.passed ? 1 : 0)) / 3 * 100) : 0;
+      const tag = !c.ready ? `<span class="pill">준비 중</span>` : e && e.passed ? `<span class="pill done">통과 ${e.best}점</span>` : `<span class="pill go">${pct}%</span>`;
+      return `<button class="chap" data-n="${c.n}" ${c.ready ? "" : "disabled"}><span class="no">${c.n}</span>
+        <span><h3>${esc(c.ko)}</h3><small>${wtxt(c)}</small>${c.ready ? `<div class="bar"><i style="width:${pct}%"></i></div>` : ""}</span>${tag}</button>`;
+    }).join("")}
+    <button class="chap" id="final" ${finalOpen() ? "" : "disabled"}><span class="no">★</span><span><h3>최종 모의고사</h3><small>${SAENG ? `${S1 ? "4과목" : "고른 5과목"} · 과목당 20문항 · ${FINAL_MIN}분${passedCount() >= NSUB ? "" : ` · ${S1 ? "네" : "다섯"} 과목을 먼저 끝내고 풀면 더 좋아요`}` : `120문항 · 120분 · NASM 공식 출제표의 영역 비율${allPassed() ? "" : " · 여섯 장을 먼저 끝내고 풀면 더 좋아요"}`}</small></span>${S.final ? `<span class="pill ${S.finalPassed ? "done" : "go"}">최고 ${S.final.best}점</span>` : `<span class="pill">${passedCount()}/${SAENG ? NSUB : 6}</span>`}</button>
+    <div class="tools">
+      <button id="tWrong"><b>오답 노트</b><small>${wrongIds().length}문제</small></button>
+      <button id="tStar"><b>별표 문제</b><small>${Object.keys(S.star).length}문제</small></button>
+      <button id="tStats"><b>학습 통계</b><small>${Object.keys(S.days).length}일 공부함</small></button>
+      <button id="tSet"><b>설정</b><small>글자 크기 · 기록 백업</small></button>
+    </div>
+    ${SAENG ? `<a class="btn ghost" href="https://sqms.kspo.or.kr/exam/wrQnaList.kspo" target="_blank" rel="noopener" style="display:block;box-sizing:border-box;text-align:center;text-decoration:none">공식 기출문제 풀러 가기 · 국민체육진흥공단</a>
+    <p class="note">앱으로 개념을 잡은 뒤, 마지막 점검은 공단이 공개한 실제 기출문제로 해 보세요. 최근 3~4년 치를 시간 재고 풀면 실전 감각이 확실히 잡혀요.</p>` : ""}
+    <button class="btn ghost" id="swap">다른 시험 공부하기 · 지금은 ${SAENG ? "생활스포츠지도사 " + GRADE : "NASM-CPT"}</button>
+    ${AD ? `<div class="ad"><iframe src="${esc(AD)}" width="100%" height="120" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" loading="lazy" title="쿠팡 추천 상품"></iframe><p>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></div>` : ""}
+    <p class="note">${SAENG ? "이 앱은 개인이 만든 학습 앱으로, 문화체육관광부·국민체육진흥공단의 공식 앱이 아니며 제휴 관계가 없어요." : "이 앱은 개인이 만든 학습 앱으로, NASM·KFTA의 공식 앱이 아니며 제휴 관계가 없어요."}</p>
+  </div>`;
+  m.querySelectorAll(".chap[data-n]").forEach(b => b.onclick = () => chapter(+b.dataset.n));
+  if (finalOpen()) $("#final").onclick = finalIntro;
+  $("#intro").onclick = intro; $("#swap").onclick = chooseExam;
+  $("#tWrong").onclick = () => review("wrong"); $("#tStar").onclick = () => review("star");
+  $("#tStats").onclick = stats; $("#tSet").onclick = settings;
+  window.scrollTo(0, 0);
+}
+
+function chapter(n) {
+  const c = CH.find(x => x.n === n), solved = c.practice.filter(q => S.ans[q.id]).length;
+  const right = c.practice.filter(q => S.ans[q.id] === q.ans).length, e = S.exam[n];
+  const next = !S.read[n] ? 1 : solved < c.practice.length ? 2 : 3;
+  $("#main").innerHTML = `<div class="stack">
+    <button class="back" id="back">← ${U} 목록</button>
+    <div><div class="eyebrow">${SAENG ? "" : n + "장 · "}${wtxt(c)}</div><h1 class="title">${esc(c.ko)}</h1></div>
+    <div class="steprow"><button class="step ${next === 1 ? "next" : ""}" id="s1"><span class="tag">${n}-1</span><span><h3>핵심 내용</h3><small>${S.read[n] ? "다 읽었어요 · 언제든 다시 볼 수 있어요" : "시험에 나오는 것만 쉽게 정리했어요"}</small></span></button>
+      <button class="reset" id="r1" ${S.read[n] ? "" : "disabled"}>초기화</button></div>
+    <div class="steprow"><button class="step ${next === 2 ? "next" : ""}" id="s2"><span class="tag">${n}-2</span><span><h3>문제로 익히기</h3><small>${solved}/${c.practice.length}문항 풂 · ${right}개 맞힘 · 풀면 바로 해설 · 자동 저장</small></span></button>
+      <button class="reset" id="r2" ${solved || S.order["p" + n] ? "" : "disabled"}>초기화</button></div>
+    <div class="steprow"><button class="step ${next === 3 ? "next" : ""}" id="s3"><span class="tag">${n}-3</span><span><h3>실전 문제</h3><small>${S.run["e" + n] ? `풀던 문제 있음 · ${Object.keys(S.run["e" + n].ans).length}/${c.exam.length} 답함 · ` : ""}${e ? `최고 ${e.best}점 · ${e.passed ? "통과했어요" : "80점 넘으면 통과"}` : `${c.exam.length}문항 · 80점 넘으면 통과 · 준비되면 도전`}</small></span></button>
+      <button class="reset" id="r3" ${e || S.run["e" + n] ? "" : "disabled"}>초기화</button></div>
+    <p class="note">초기화하면 그 단계 기록만 지워지고, 다시 풀 때 문제 순서와 보기 순서가 새로 섞여요.</p>
+  </div>`;
+  $("#back").onclick = home; $("#s1").onclick = () => core(n); $("#s2").onclick = () => practice(n); $("#s3").onclick = () => examIntro(n);
+  $("#r1").onclick = () => { if (resetRead(n)) chapter(n); };
+  $("#r2").onclick = () => { if (resetPractice(n)) chapter(n); };
+  $("#r3").onclick = () => { if (resetExam(n)) chapter(n); };
+  window.scrollTo(0, 0);
+}
+
+/* small Markdown reader for the core notes (headings, paragraphs, nested lists, tables, quotes, bold, code), so the app needs no network */
+function mdToHtml(src) {
+  const inline = s => esc(s).replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>").replace(/`([^`]+)`/g, "<code>$1</code>");
+  const lines = src.replace(/\r/g, "").split("\n"), out = [];
+  let i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (!l.trim()) { i++; continue; }
+    let m;
+    if ((m = l.match(/^(#{1,3})\s+(.*)$/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if (/^\s*-{3,}\s*$/.test(l)) { out.push("<hr>"); i++; continue; }
+    if (/^>/.test(l)) {
+      const ps = []; while (i < lines.length && /^>/.test(lines[i])) ps.push(`<p>${inline(lines[i++].replace(/^>\s?/, ""))}</p>`);
+      out.push(`<blockquote>${ps.join("")}</blockquote>`); continue;
+    }
+    if (/^\s*\|/.test(l)) {
+      const rows = []; while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
+      const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(x => inline(x.trim()));
+      const body = rows.slice(/^\s*\|[\s:|-]+\|\s*$/.test(rows[1] || "") ? 2 : 1);
+      out.push(`<div class="tw"><table><thead><tr>${cells(rows[0]).map(x => `<th>${x}</th>`).join("")}</tr></thead><tbody>${body.map(r => `<tr>${cells(r).map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
+    if (/^\s*([-*]|\d+\.)\s/.test(l)) {          // list, nested by 2-space indent
+      const stack = [];
+      while (i < lines.length && /^\s*([-*]|\d+\.)\s/.test(lines[i])) {
+        const mm = lines[i].match(/^(\s*)([-*]|\d+\.)\s+(.*)$/), depth = Math.floor(mm[1].length / 2), tag = /\d/.test(mm[2]) ? "ol" : "ul";
+        while (stack.length > depth + 1) out.push(`</li></${stack.pop()}>`);
+        if (stack.length === depth + 1) out.push("</li>"); else out.push(`<${tag}>`), stack.push(tag);
+        out.push(`<li>${inline(mm[3])}`); i++;
+      }
+      while (stack.length) out.push(`</li></${stack.pop()}>`);
+      continue;
+    }
+    const ps = []; while (i < lines.length && lines[i].trim() && !/^(#{1,3}\s|>|\s*\||\s*([-*]|\d+\.)\s|\s*-{3,}\s*$)/.test(lines[i])) ps.push(inline(lines[i++].trim()));
+    out.push(`<p>${ps.join(" ")}</p>`);
+  }
+  return out.join("\n");
+}
+
+function core(n) {
+  const c = CH.find(x => x.n === n);
+  const html = mdToHtml(c.core);
+  $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${lab(n)}</button>
+    <article class="sheet">${html}</article>
+    <button class="btn" id="done">다 읽었어요, 문제 풀러 갈게요</button></div>`;
+  $("#back").onclick = () => chapter(n);
+  $("#done").onclick = () => { S.read[n] = true; save(); talk("머리에 들어온 것 같아…! 아마도"); practice(n); };
+  window.scrollTo(0, 0);
+}
+
+/* practice: one question at a time, answer then full explanation right away */
+function practice(n, onlyWrong) {
+  const c = CH.find(x => x.n === n);
+  if (!S.order["p" + n]) { S.order["p" + n] = mkOrder(c.practice); save(); }   // a new shuffle after every reset
+  const od = S.order["p" + n];
+  const all = od.q.map(id => BY_ID[id]).filter(Boolean).concat(c.practice.filter(q => !od.q.includes(q.id)));
+  const list = onlyWrong ? all.filter(q => S.ans[q.id] && S.ans[q.id] !== q.ans) : all;
+  if (!list.length) { chapter(n); return; }
+  let i = onlyWrong ? 0 : Math.max(0, list.findIndex(q => !S.ans[q.id]));
+  if (i < 0) i = 0;
+  const show = () => {
+    if (i >= list.length) return practiceDone(n);
+    const q = list[i], done = S.ans[q.id];
+    $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${lab(n)}</button>
+      <div class="qhead"><span>${n}-2 문제로 익히기${onlyWrong ? " · 틀린 문제만" : ""}</span><span>${i + 1} / ${list.length}</span></div>
+      <div class="dots">${list.map((x, k) => `<i class="${S.ans[x.id] ? (S.ans[x.id] === x.ans ? "ok" : "no") : ""} ${k === i ? "now" : ""}"></i>`).join("")}</div>
+      <div class="qcard" id="qc"></div>
+      <div class="row"><button class="btn ghost" id="prev" ${i === 0 ? "disabled" : ""}>이전</button><button class="btn" id="nx">${i === list.length - 1 ? "결과 보기" : "다음 문제"}</button></div></div>`;
+    $("#back").onclick = () => chapter(n);
+    renderQ(q, $("#qc"), {instant: true, given: onlyWrong ? null : done, ord: od.o[q.id], onAnswer: id => { S.ans[q.id] = id; record(q, id); save(); react(id === q.ans); }});
+    $("#prev").onclick = () => { i--; show(); };
+    $("#nx").onclick = () => { i++; show(); };
+    window.scrollTo(0, 0);
+  };
+  show();
+}
+function practiceDone(n) {
+  const c = CH.find(x => x.n === n), right = c.practice.filter(q => S.ans[q.id] === q.ans).length, wrong = c.practice.filter(q => S.ans[q.id] && S.ans[q.id] !== q.ans).length;
+  $("#main").innerHTML = `<div class="stack"><div class="result"><div class="eyebrow">${n}-2 문제로 익히기</div><div class="big">${right}/${c.practice.length}</div>
+    <p>${wrong ? `틀린 ${wrong}문제를 한 번 더 풀어 보고, 자신 있으면 실전 문제로 가요.` : "전부 맞혔어요! 실전 문제로 가요."}</p></div>
+    ${wrong ? `<button class="btn ghost" id="redo">틀린 문제만 다시 풀기</button>` : ""}
+    <button class="btn ghost" id="again">순서를 새로 섞어서 처음부터 다시 풀기</button>
+    <button class="btn" id="go">준비됐어요, 실전 문제 풀래요</button><button class="back" id="back">← ${lab(n)}</button></div>`;
+  if (wrong) $("#redo").onclick = () => practice(n, true);
+  $("#again").onclick = () => { if (resetPractice(n)) practice(n); };
+  $("#go").onclick = () => examIntro(n); $("#back").onclick = () => chapter(n);
+}
+
+/* shared question card. instant: reveal answer and every option's explanation on click */
+// ord: the shuffled option order for this attempt, e.g. "cadb" = show option c as A, a as B, ...; answers stay stored by the original key
+function renderQ(q, host, {instant, given, onAnswer, ord}) {
+  const L = ord || "abcd", D = "ABCD";
+  const [stem, ...box] = q.q.split("\n");   // lines after the first are the exam-style <보기> box
+  host.innerHTML = `<p class="qtext" data-id="${q.id}">${esc(stem)}</p>${box.length ? `<div class="bogi">${esc(box.join("\n"))}</div>` : ""}<div class="opts">${L.split("").map((k, p) => `<button class="opt" data-k="${k}"><span class="l">${D[p]}</span><span>${esc(q.c[k])}</span></button>`).join("")}</div>
+    <div class="qtools"><button class="qstar ${S.star[q.id] ? "on" : ""}" aria-pressed="${!!S.star[q.id]}">${S.star[q.id] ? "★ 별표함" : "☆ 별표"}</button></div><div id="exb"></div>`;
+  const sb = host.querySelector(".qstar");
+  sb.onclick = () => { if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1; save(); sb.classList.toggle("on", !!S.star[q.id]); sb.setAttribute("aria-pressed", !!S.star[q.id]); sb.textContent = S.star[q.id] ? "★ 별표함" : "☆ 별표"; };
+  const reveal = pickId => {
+    host.querySelectorAll(".opt").forEach(b => { b.classList.add("locked"); if (b.dataset.k === q.ans) b.classList.add("ok"); else if (b.dataset.k === pickId) b.classList.add("no"); });
+    const ok = pickId === q.ans;
+    host.querySelector("#exb").innerHTML = `<div class="ex"><div class="verdict ${ok ? "ok" : "no"}">${ok ? "정답!" : `틀렸어요 · 정답은 ${D[L.indexOf(q.ans)]}`}</div>
+      ${L.split("").map((k, p) => `<p class="${k === q.ans ? "right" : ""}"><b>${D[p]}</b> ${q.ck ? `<strong class="ck">${esc(q.ck[k])}</strong><br>` : ""}${esc(q.ex[k])}</p>`).join("")}</div>`;
+  };
+  if (instant && given) { reveal(given); return; }
+  host.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    if (b.classList.contains("locked")) return;
+    if (!instant) { host.querySelectorAll(".opt").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); onAnswer(b.dataset.k); return; }
+    reveal(b.dataset.k); onAnswer(b.dataset.k);
+  });
+  if (!instant && given) host.querySelector(`[data-k="${given}"]`).classList.add("pick");
+}
+
+/* chapter exam: no feedback until submit; 80% to pass */
+function examIntro(n) {
+  const c = CH.find(x => x.n === n), e = S.exam[n];
+  $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${lab(n)}</button>
+    <div class="qcard"><div class="eyebrow" style="color:#8a7a5a">${n}-3 실전 문제</div><h2 style="font-size:26px;margin:4px 0 10px">${esc(c.ko)} 실전</h2>
+    <p>· ${c.exam.length}문항이고, 앞에서 푼 문제와 다른 새 문제예요.<br>· 푸는 동안엔 정답이 안 나와요. 제출하면 해설까지 한꺼번에 보여 줘요.<br>· <b>80점을 넘으면 통과</b>예요. ${SAENG ? "실제 합격선(평균 60점)보다 높게" : "실제 합격선(70점)보다 조금 높게"} 잡았어요.</p>
+    ${e ? `<p class="note" style="color:#7a6a4a">지난 최고 점수 ${e.best}점</p>` : ""}</div>
+    ${startButtons(S.run["e" + n], c.exam.length)}</div>`;
+  $("#back").onclick = () => chapter(n);
+  $("#start").onclick = () => exam(n, false);
+  if ($("#resume")) $("#resume").onclick = () => exam(n, true);
+  window.scrollTo(0, 0);
+}
+// "continue" when an attempt is saved, otherwise just "start"; starting fresh always reshuffles
+const startButtons = (run, total) => run
+  ? `<button class="btn" id="resume">이어서 풀기 · ${Object.keys(run.ans).length}/${total} 답함</button><button class="btn ghost" id="start">처음부터 새로 풀기 (순서 새로 섞음)</button>`
+  : `<button class="btn" id="start">시작</button>`;
+function exam(n, resume) {
+  const c = CH.find(x => x.n === n), key = "e" + n;
+  if (!resume || !S.run[key] || S.run[key].q.some(id => !BY_ID[id])) { S.run[key] = Object.assign(mkOrder(c.exam), {ans: {}, i: 0}); save(); }   // after a content update a saved attempt may name removed questions: start fresh
+  const R = S.run[key], qs = R.q.map(id => BY_ID[id]).filter(Boolean), ans = R.ans;
+  let i = Math.min(R.i, qs.length - 1);
+  const show = () => {
+    const q = qs[i]; R.i = i; save();
+    $("#main").innerHTML = `<div class="stack"><div class="qhead"><span>${n}-3 실전 문제 · 자동 저장</span><span>${i + 1} / ${qs.length} · 답한 문제 ${Object.keys(ans).length}</span></div>
+      <div class="qcard" id="qc"></div>
+      <div class="row"><button class="btn ghost" id="prev" ${i === 0 ? "disabled" : ""}>이전</button><button class="btn" id="nx">${i === qs.length - 1 ? "제출" : "다음"}</button></div><div id="warn"></div></div>`;
+    renderQ(q, $("#qc"), {instant: false, given: ans[q.id], ord: R.o[q.id], onAnswer: id => { ans[q.id] = id; save(); }});
+    $("#prev").onclick = () => { i--; show(); };
+    $("#nx").onclick = () => {
+      if (i < qs.length - 1) { i++; show(); return; }
+      const left = qs.length - Object.keys(ans).length;
+      if (left) { $("#warn").innerHTML = `<div class="qcard"><p>${left}문제를 안 풀었어요. 그래도 제출할까요?</p><button class="btn" id="sure">제출</button></div>`; $("#sure").onclick = () => finish(n, qs, ans, R.o); return; }
+      finish(n, qs, ans, R.o);
+    };
+    window.scrollTo(0, 0);
+  };
+  show();
+}
+function finish(n, qs, ans, ord) {
+  delete S.run["e" + n];   // the next attempt starts with a new shuffle
+  qs.forEach(q => record(q, ans[q.id]));
+  const right = qs.filter(q => ans[q.id] === q.ans).length, score = Math.round(right / qs.length * 100), pass = score >= PASS * 100;
+  const before = rankIdx(), prev = S.exam[n] || {best: 0, passed: false};
+  S.exam[n] = {best: Math.max(prev.best, score), passed: prev.passed || pass}; save();
+  const up = rankIdx() > before;
+  applySprite();
+  if (up) { talk(`${rank().name} 승급! 몸이 좀 커졌다!`, 4000); hero.classList.remove("cheer"); void hero.offsetWidth; hero.classList.add("cheer"); }
+  else talk(pass ? rank().pass : rank().fail, 2600);
+  $("#main").innerHTML = `<div class="stack"><div class="result"><div class="eyebrow">${n}-3 실전 문제 결과</div><div class="big">${score}점</div>
+    <p>${right}/${qs.length} 정답 · ${pass ? (up ? `<b>${rank().name}</b>(으)로 승급했어요!` : "통과했어요!") : "80점까지 조금만 더! 틀린 문제 해설을 보고 다시 도전해요."}</p></div>
+    ${qs.map((q, k) => `<div class="qcard" id="r${k}"></div>`).join("")}
+    <button class="btn" id="home">${U} 목록으로</button></div>`;
+  qs.forEach((q, k) => renderQ(q, $("#r" + k), {instant: true, given: ans[q.id] || "x", ord: ord[q.id], onAnswer() {}}));
+  $("#home").onclick = home;
+  window.scrollTo(0, 0);
+}
+
+/* final mock exam: 120 questions in the official domain weights, 120-minute timer, 70% to pass like the real exam */
+const FINAL = DATA.final || [];
+const FINAL_PASS = SAENG ? 0.6 : 0.7, FINAL_MIN = S1 ? 80 : SAENG ? 100 : 120, SUBJ_MIN = 0.4;
+// 생체: the learner picks the 5 subjects they will take; the mock draws 20 questions from each
+const picked = () => { if (S1) return CH.map(c => c.n);   // 1급: every subject is required
+  const p = Array.isArray(S.pick) ? S.pick.filter(n => CH.some(c => c.n === n)) : []; return p.length === 5 ? p : [1, 2, 3, 4, 7].filter(n => CH.some(c => c.n === n)); };
+const finalTotal = () => SAENG ? picked().length * 20 : CH.reduce((s, c) => s + nq(c), 0);
+const finalOpen = () => FINAL.length > 0;
+const allPassed = () => CH.length > 0 && CH.every(c => S.exam[c.n] && S.exam[c.n].passed);
+function finalIntro() {
+  if (SAENG) S.pick = picked();   // a choice left half-made (not 5 subjects) falls back to a full one, so the chips and the exam agree
+  $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${U} 목록</button>
+    <div class="qcard"><div class="eyebrow" style="color:#8a7a5a">최종 모의고사</div><h2 style="font-size:26px;margin:4px 0 10px">진짜 시험처럼</h2>
+    ${S1 ? `<p>· <b>네 과목 모두</b> 과목마다 20문항씩 ${finalTotal()}문항, ${FINAL_MIN}분이에요. 문제는 매번 새로 뽑아요.<br>` : SAENG ? `<p>· 시험에서 고를 <b>다섯 과목</b>을 정해요. 과목마다 20문항씩 ${finalTotal()}문항, ${FINAL_MIN}분이에요.</p>
+    <div class="seg picks">${CH.map(c => `<button data-p="${c.n}" class="${picked().includes(c.n) ? "on" : ""}">${esc(c.ko)}</button>`).join("")}</div><p>` : `<p>· ${finalTotal()}문항, ${FINAL_MIN}분. NASM 공식 출제표의 영역 비율로 나와요 (${CH.map(c => `${c.n}장 ${c.w}`).join(" · ")}). 문제 ${FINAL.length}개 중에서 매번 새로 뽑아요.<br>`}
+    · 앞에서 푼 문제와 다른 새 문제예요. 푸는 동안엔 정답이 안 나와요.<br>· 시간이 다 되면 자동으로 제출돼요. 실제 시험처럼 앱을 나가 있어도 시간은 계속 흘러요.<br>· ${SAENG ? "<b>평균 60점 이상, 그리고 모든 과목 40점 이상이면 합격</b>이에요. 한 과목이라도 40점 아래면 과락이에요. 끝나면 과목별 점수를 보여 줘요." : "<b>맞힌 비율 70% 이상을 합격선으로 봐요</b>(실제 시험은 환산 점수 70점). 끝나면 장별 점수로 약한 곳을 알려 줘요."}</p>
+    ${S.final ? `<p class="note" style="color:#7a6a4a">지난 최고 점수 ${S.final.best}점</p>` : ""}
+    ${S.run.final ? `<p class="note" style="color:#7a6a4a">풀던 시험이 저장돼 있어요 · 남은 시간 ${Math.max(0, Math.ceil(((S.run.final.end || Date.now() + S.run.final.rem) - Date.now()) / 60000))}분</p>` : ""}</div>
+    ${startButtons(S.run.final, S.run.final ? S.run.final.q.length : finalTotal())}
+    <button class="back" id="rf">최종 모의고사 기록 초기화</button></div>`;
+  $("#back").onclick = home;
+  $("#start").onclick = () => finalExam(false);
+  if ($("#resume")) $("#resume").onclick = () => finalExam(true);
+  $("#rf").onclick = () => { if (resetFinal()) finalIntro(); };
+  document.querySelectorAll(".picks button").forEach(b => b.onclick = () => {
+    const n = +b.dataset.p, k0 = Array.isArray(S.pick) ? S.pick : picked(), p = k0.filter(x => CH.some(c => c.n === x)), k = p.indexOf(n);   // edit the half-made choice, not the default
+    if (k >= 0) p.splice(k, 1); else p.push(n);
+    S.pick = p.sort((a, b) => a - b); save();
+    if (p.length === 5) return finalIntro();
+    document.querySelectorAll(".picks button").forEach(x => x.classList.toggle("on", p.includes(+x.dataset.p)));
+    $("#start").disabled = true; $("#start").textContent = `과목을 5개 골라 주세요 (지금 ${p.length}개)`;
+  });
+  window.scrollTo(0, 0);
+}
+let finalTimer = 0;
+function finalExam(resume) {
+  const old = S.run.final;   // time ran out while the app was closed: hand in what was answered, like the real exam
+  if (resume && old && old.end && old.end <= Date.now() && !old.q.some(id => !BY_ID[id])) return finalDone(old.q.map(id => BY_ID[id]), old.ans, old.o);
+  if (!resume || !S.run.final || S.run.final.q.some(id => !BY_ID[id]) || !((S.run.final.end || Date.now() + (S.run.final.rem || 0)) > Date.now())) {
+    const pickQs = SAENG ? picked().flatMap(n => shuffle(FINAL.filter(q => q.sec === n)).slice(0, 20)) : CH.flatMap(c => shuffle(FINAL.filter(q => q.sec === c.n)).slice(0, nq(c)));
+    S.run.final = Object.assign(mkOrder(pickQs), {ans: {}, i: 0, end: Date.now() + FINAL_MIN * 60000}); save();
+  }
+  const R = S.run.final, qs = R.q.map(id => BY_ID[id]).filter(Boolean), ans = R.ans;
+  let i = Math.min(R.i, qs.length - 1);
+  if (!R.end) R.end = Date.now() + R.rem;   // older saves kept only the time left
+  const end = R.end;   // like the real exam, the clock keeps running while the app is closed or hidden
+  const left = () => Math.max(0, end - Date.now());
+  const clock = () => { const s = Math.ceil(left() / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+  clearInterval(finalTimer);
+  finalTimer = setInterval(() => { const t = $("#timer"); if (t) t.textContent = clock(); if (!left()) finalDone(qs, ans, R.o); }, 1000);
+  const show = () => {
+    const q = qs[i]; R.i = i; save();
+    $("#main").innerHTML = `<div class="stack"><div class="qhead"><span>최종 모의고사 · 남은 시간 <b id="timer">${clock()}</b> · 자동 저장</span><span>${i + 1} / ${qs.length} · 답한 문제 ${Object.keys(ans).length}</span></div>
+      <div class="qcard" id="qc"></div>
+      <div class="row"><button class="btn ghost" id="prev" ${i === 0 ? "disabled" : ""}>이전</button><button class="btn" id="nx">${i === qs.length - 1 ? "제출" : "다음"}</button></div><div id="warn"></div></div>`;
+    renderQ(q, $("#qc"), {instant: false, given: ans[q.id], ord: R.o[q.id], onAnswer: id => { ans[q.id] = id; save(); }});
+    $("#prev").onclick = () => { i--; show(); };
+    $("#nx").onclick = () => {
+      if (i < qs.length - 1) { i++; show(); return; }
+      const miss = qs.length - Object.keys(ans).length;
+      if (miss) { $("#warn").innerHTML = `<div class="qcard"><p>${miss}문제를 안 풀었어요. 그래도 제출할까요?</p><button class="btn" id="sure">제출</button></div>`; $("#sure").onclick = () => finalDone(qs, ans, R.o); return; }
+      finalDone(qs, ans, R.o);
+    };
+    window.scrollTo(0, 0);
+  };
+  show();
+}
+function finalDone(qs, ans, ord) {
+  clearInterval(finalTimer); delete S.run.final;
+  qs.forEach(q => record(q, ans[q.id]));
+  const part = f => { const d = qs.filter(f), r = d.filter(q => ans[q.id] === q.ans).length; return {n: d.length, r, p: d.length ? Math.round(r / d.length * 100) : 0}; };
+  const fresh1 = part(q => !S.fseen[q.id]), again = part(q => S.fseen[q.id]);   // 처음 본 문제와 전에 모의고사에서 본 문제는 따로 매겨요
+  qs.forEach(q => S.fseen[q.id] = 1);
+  const doms = CH.map(c => { const d = qs.filter(q => q.sec === c.n), r = d.filter(q => ans[q.id] === q.ans).length; return {c, r, n: d.length, p: d.length ? Math.round(r / d.length * 100) : 0}; }).filter(d => d.n);
+  const cut = SAENG ? doms.filter(d => d.p < SUBJ_MIN * 100) : [];   // 과락: any subject under 40 fails the whole exam
+  const right = qs.filter(q => ans[q.id] === q.ans).length, score = Math.round(right / qs.length * 100), pass = score >= FINAL_PASS * 100 && !cut.length;
+  const before = rankIdx(), prev = S.final || {best: 0};
+  S.final = {best: Math.max(prev.best, score)}; if (pass) S.finalPassed = true; save();
+  const up = rankIdx() > before;
+  applySprite();
+  if (up) { talk(`${rank().name} 승급! 진짜 시험도 이대로!`, 4000); hero.classList.remove("cheer"); void hero.offsetWidth; hero.classList.add("cheer"); }
+  else talk(pass ? rank().pass : rank().fail, 2600);
+  $("#main").innerHTML = `<div class="stack"><div class="result"><div class="eyebrow">최종 모의고사 결과</div><div class="big">${score}점</div>
+    <p>${right}/${qs.length} 정답 · ${pass ? (up ? `<b>${rank().name}</b>(으)로 승급했어요! 실제 시험도 이대로만 하면 돼요.` : "합격선을 넘었어요!") : cut.length ? `평균은 ${score}점이지만 ${cut.map(d => esc(d.c.ko)).join(", ")} 과목이 40점 아래라 과락이에요.` : `${FINAL_PASS * 100}점까지 조금만 더! 아래에서 약한 ${U}을 확인해요.`}</p></div>
+    ${again.n ? `<div class="qcard"><h3 style="margin:0 0 8px">처음 본 문제 vs 다시 푼 문제</h3><p>처음 본 문제 <b>${fresh1.r}/${fresh1.n} · ${fresh1.p}%</b><br>전에 모의고사에서 본 문제 <b>${again.r}/${again.n} · ${again.p}%</b></p><p class="note" style="color:#7a6a4a">실력은 <b>처음 본 문제 점수</b>로 판단해요. 다시 푼 문제는 답을 기억해서 높게 나올 수 있어요.</p></div>` : ""}
+    <div class="qcard"><h3 style="margin:0 0 8px">${U}별 점수</h3>${doms.map(d => `<div style="margin:8px 0"><div style="display:flex;justify-content:space-between;gap:8px"><span>${SAENG ? "" : d.c.n + ". "}${esc(d.c.ko)}</span><b>${d.r}/${d.n} · ${d.p}%</b></div><div class="bar"><i style="width:${d.p}%"></i></div></div>`).join("")}
+    <p class="note" style="color:#7a6a4a">${SAENG ? "40점 아래는 과락, 60점이 안 되는 과목은 핵심 정리와 틀린 문제를 다시 봐요." : "70%가 안 되는 장은 핵심 정리와 틀린 문제를 다시 봐요."}</p></div>
+    ${qs.map((q, k) => `<div class="qcard" id="r${k}"></div>`).join("")}
+    <button class="btn" id="home">${U} 목록으로</button></div>`;
+  qs.forEach((q, k) => renderQ(q, $("#r" + k), {instant: true, given: ans[q.id] || "x", ord: ord[q.id], onAnswer() {}}));
+  $("#home").onclick = home;
+  window.scrollTo(0, 0);
+}
+
+/* review: every wrong answer from anywhere (practice, chapter exams, mock), or starred questions; a right answer clears it from the notebook */
+function review(kind) {
+  const ids = kind === "wrong" ? wrongIds() : Object.keys(S.star).filter(id => BY_ID[id]);
+  const title = kind === "wrong" ? "오답 노트" : "별표 문제";
+  if (!ids.length) {
+    $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${U} 목록</button><div class="qcard"><h2 style="margin:0 0 8px">${title}</h2>
+      <p>${kind === "wrong" ? "아직 틀린 문제가 없어요. 문제를 풀다 틀리면 여기 모여요. 다시 풀어서 맞히면 빠져요." : "별표한 문제가 없어요. 문제 아래 '☆ 별표'를 누르면 여기 모여요."}</p></div></div>`;
+    $("#back").onclick = home; window.scrollTo(0, 0); return;
+  }
+  const list = shuffle(ids).map(id => BY_ID[id]), ord = Object.fromEntries(list.map(q => [q.id, shuffle([..."abcd"]).join("")])), done = {};
+  let i = 0;
+  const show = () => {
+    if (i >= list.length) { home(); talk(kind === "wrong" ? pick(rank().good) : "복습 끝!", 2000); return; }
+    const q = list[i], ch = CH.find(c => c.n === (/^\d/.test(q.id) ? parseInt(q.id) : q.sec));   // chapter questions: "2-2-05"; mock questions carry their chapter in sec
+    $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${U} 목록</button>
+      <div class="qhead"><span>${title} · ${ch ? (SAENG ? esc(ch.ko) : `${ch.n}장 ${esc(ch.ko)}`) : "최종 모의고사"}</span><span>${i + 1} / ${list.length}</span></div>
+      <div class="qcard" id="qc"></div>
+      <div class="row"><button class="btn ghost" id="prev" ${i === 0 ? "disabled" : ""}>이전</button><button class="btn" id="nx">${i === list.length - 1 ? "끝내기" : "다음 문제"}</button></div></div>`;
+    $("#back").onclick = home;
+    renderQ(q, $("#qc"), {instant: true, given: done[q.id], ord: ord[q.id], onAnswer: id => { done[q.id] = id; record(q, id); save(); react(id === q.ans); }});
+    $("#prev").onclick = () => { i--; show(); };
+    $("#nx").onclick = () => { i++; show(); };
+    window.scrollTo(0, 0);
+  };
+  show();
+}
+
+/* stats: progress and accuracy per chapter, study days */
+function stats() {
+  const rows = CH.map(c => {
+    const solved = c.practice.filter(q => S.ans[q.id]), right = solved.filter(q => S.ans[q.id] === q.ans).length;
+    const p = solved.length ? Math.round(right / solved.length * 100) : 0, e = S.exam[c.n];
+    return {c, solved: solved.length, right, p, e};
+  });
+  const tried = rows.filter(r => r.solved >= 5), weak = tried.length ? tried.reduce((a, b) => a.p <= b.p ? a : b) : null;
+  const days = Object.keys(S.days).sort(), last = [...Array(14)].map((_, k) => { const d = new Date(); d.setDate(d.getDate() - 13 + k); return d.toLocaleDateString("sv"); });
+  $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${U} 목록</button>
+    <div class="qcard"><h2 style="margin:0 0 4px">학습 통계</h2><p class="note" style="color:#7a6a4a">공부한 날 ${days.length}일 · 오답 노트 ${wrongIds().length}문제 · 별표 ${Object.keys(S.star).length}문제</p>
+      <div class="cal">${last.map(d => `<i class="${S.days[d] ? "on" : ""}" title="${d}"></i>`).join("")}</div><p class="note" style="color:#7a6a4a;margin-top:4px">최근 2주 · 칠해진 칸이 공부한 날이에요</p></div>
+    <div class="qcard"><h3 style="margin:0 0 8px">${U}별 정답률 (문제로 익히기)</h3>
+      ${rows.map(r => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;gap:8px"><span>${r.c.n}. ${esc(r.c.ko)}</span><b>${r.solved ? `${r.right}/${r.solved} · ${r.p}%` : "아직 안 풂"}</b></div>
+        <div class="bar"><i style="width:${r.p}%"></i></div><small style="color:#7a6a4a">${r.solved}/${r.c.practice.length}문항 풂 · 실전 ${r.e ? `최고 ${r.e.best}점${r.e.passed ? " · 통과" : ""}` : "아직 안 봄"}</small></div>`).join("")}
+      ${S.final ? `<p style="margin:12px 0 0"><b>최종 모의고사 최고 ${S.final.best}점</b>${S.finalPassed ? " · 합격선 통과" : ""}</p>` : ""}
+      ${weak ? `<p class="note" style="color:#7a6a4a;margin-top:10px">가장 약한 곳: <b>${SAENG ? "" : weak.c.n + "장 "}${esc(weak.c.ko)}</b> (${weak.p}%). 핵심 내용을 다시 읽고 오답 노트를 풀어 봐요.</p>` : ""}</div></div>`;
+  $("#back").onclick = home; window.scrollTo(0, 0);
+}
+
+/* settings: text size, backup / restore of all records, full reset */
+function settings() {
+  const sizes = [["s", "작게"], ["m", "보통"], ["l", "크게"], ["xl", "아주 크게"]];
+  $("#main").innerHTML = `<div class="stack"><button class="back" id="back">← ${U} 목록</button>
+    <div class="qcard"><h3 style="margin:0 0 8px">글자 크기</h3><div class="seg">${sizes.map(([k, t]) => `<button data-f="${k}" class="${(S.font || "m") === k ? "on" : ""}">${t}</button>`).join("")}</div></div>
+    <div class="qcard"><h3 style="margin:0 0 6px">기록 백업</h3><p class="note" style="color:#7a6a4a">공부 기록은 이 기기에만 저장돼요. 앱을 지우거나 기기를 바꾸기 전에 파일로 내보내 두고, 새 기기에서 불러오면 그대로 이어져요.</p>
+      <div class="row" style="margin-top:8px"><button class="btn ghost" id="exp">기록 내보내기</button><button class="btn ghost" id="imp">기록 불러오기</button></div><input type="file" id="file" accept="application/json,.json" hidden></div>
+    <div class="qcard"><h3 style="margin:0 0 6px">전체 초기화</h3><p class="note" style="color:#7a6a4a">모든 공부 기록, 점수, 등급을 처음 상태로 되돌려요. 되돌릴 수 없어요.</p><button class="btn ghost" id="wipe" style="margin-top:8px">전체 기록 지우기</button></div></div>`;
+  $("#back").onclick = home;
+  document.querySelectorAll(".seg button").forEach(b => b.onclick = () => { S.font = b.dataset.f; save(); applyFont(); settings(); });
+  $("#exp").onclick = async () => {
+    const filename = `${SAENG ? "생활스포츠지도사" + GRADE : "멸치에서트레이너까지"}_기록_${today()}.json`, data = JSON.stringify({app: KEY, savedAt: new Date().toISOString(), state: S});
+    if (DL) {   // inside the Claude viewer pages cannot download directly; it asks the viewer instead
+      try { await DL.save({filename, data}); } catch (err) { if (err && err.code !== "declined") alert("여기서는 파일을 저장할 수 없어요. 앱이나 브라우저에서 다시 해 주세요."); }
+      return;
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([data], {type: "application/json"}));
+    a.download = filename; document.body.append(a); a.click(); a.remove();
+  };
+  $("#imp").onclick = () => $("#file").click();
+  $("#file").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const d = JSON.parse(await f.text());
+      if (!d || d.app !== KEY || typeof d.state !== "object" || typeof d.state.ans !== "object") throw 0;
+      if (!confirm(`${String(d.savedAt || "").slice(0, 10)}에 내보낸 기록으로 바꿀까요? 지금 기기의 기록은 덮어써져요.`)) return;
+      localStorage.setItem(KEY, JSON.stringify(d.state)); location.reload();
+    } catch (err) { alert("이 앱에서 내보낸 기록 파일이 아니에요."); }
+  };
+  $("#wipe").onclick = () => {
+    if (!confirm("정말 모든 기록을 지울까요? 되돌릴 수 없어요.")) return;
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    location.reload();
+  };
+  window.scrollTo(0, 0);
+}
+
+/* resets, one per section; each asks first and says what will be erased */
+function resetRead(n) {
+  if (!confirm(`${n}-1 핵심 내용의 '다 읽었어요' 표시를 지울까요?`)) return false;
+  delete S.read[n]; save(); return true;
+}
+function resetPractice(n) {
+  if (!confirm(`${n}-2 문제로 익히기에서 푼 기록을 모두 지울까요?\n다시 풀 때 문제 순서와 보기 순서가 새로 섞여요.`)) return false;
+  CH.find(x => x.n === n).practice.forEach(q => delete S.ans[q.id]); delete S.order["p" + n]; save(); return true;
+}
+function resetExam(n) {
+  if (!confirm(`${n}-3 실전 문제의 점수·통과 기록과 풀던 내용을 모두 지울까요?\n통과 기록이 지워지면 캐릭터 등급이 내려갈 수 있어요.`)) return false;
+  delete S.exam[n]; delete S.run["e" + n]; save(); applySprite(); return true;
+}
+function resetFinal() {
+  if (!confirm("최종 모의고사의 점수·합격 기록과 풀던 시험을 모두 지울까요?\n합격 기록이 지워지면 캐릭터 등급이 내려갈 수 있어요.")) return false;
+  delete S.final; delete S.finalPassed; delete S.run.final; S.fseen = {}; save(); applySprite(); return true;
+}
+
+applySprite(); NICK ? start() : askNick(start); requestAnimationFrame(tick);
+setTimeout(() => talk(rank().lines[0]), 900);
+// installed-app build only (its page links a manifest): keep every file on the device so the app opens without internet
+if ("serviceWorker" in navigator && document.querySelector('link[rel="manifest"]')) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+
+</body></html>

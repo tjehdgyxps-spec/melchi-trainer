@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tjehdgyxps-spec.github.io/melchi-trainer/sitemap.xml
