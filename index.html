@@ -220,6 +220,7 @@ try { window.claude && window.claude.use && window.claude.use("downloads").then(
 const PASS = 0.8;   // chapter exam pass mark, kept above the real pass line
 // 쿠팡 파트너스 위젯 주소(https://ads-partners.coupang.com/widgets.html?id=...&trackingCode=...). Empty = no ad anywhere. Shown only at the bottom of the home screen, never while studying.
 const AD = "https://ads-partners.coupang.com/widgets.html?id=1062236&template=carousel&trackingCode=AF9783779&subId=&width=680&height=120&tsource=";
+const adBox = () => AD ? `<div class="ad"><iframe src="${esc(AD)}" width="100%" height="120" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" loading="lazy" title="쿠팡 추천 상품"></iframe><p>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></div>` : "";   // home bottom + score screens, never while answering
 
 /* ---------- rank ladder: grows with achievements, not with any one exam ---------- */
 /* each rank talks differently: worn out and unsure at the bottom, brighter and more professional with every step up.
@@ -558,7 +559,7 @@ function home() {
     ${SAENG ? `<a class="btn ghost" href="https://sqms.kspo.or.kr/exam/wrQnaList.kspo" target="_blank" rel="noopener" style="display:block;box-sizing:border-box;text-align:center;text-decoration:none">공식 기출문제 풀러 가기 · 국민체육진흥공단</a>
     <p class="note">앱으로 개념을 잡은 뒤, 마지막 점검은 공단이 공개한 실제 기출문제로 해 보세요. 최근 3~4년 치를 시간 재고 풀면 실전 감각이 확실히 잡혀요.</p>` : ""}
     <button class="btn ghost" id="swap">다른 시험 공부하기 · 지금은 ${SAENG ? "생활스포츠지도사 " + GRADE : "NASM-CPT"}</button>
-    ${AD ? `<div class="ad"><iframe src="${esc(AD)}" width="100%" height="120" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" loading="lazy" title="쿠팡 추천 상품"></iframe><p>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></div>` : ""}
+    ${adBox()}
     <p class="note">${SAENG ? "이 앱은 개인이 만든 학습 앱으로, 문화체육관광부·국민체육진흥공단의 공식 앱이 아니며 제휴 관계가 없어요." : "이 앱은 개인이 만든 학습 앱으로, NASM·KFTA의 공식 앱이 아니며 제휴 관계가 없어요."}</p>
   </div>`;
   m.querySelectorAll(".chap[data-n]").forEach(b => b.onclick = () => chapter(+b.dataset.n));
@@ -754,6 +755,7 @@ function finish(n, qs, ans, ord) {
   else talk(pass ? rank().pass : rank().fail, 2600);
   $("#main").innerHTML = `<div class="stack"><div class="result"><div class="eyebrow">${n}-3 실전 문제 결과</div><div class="big">${score}점</div>
     <p>${right}/${qs.length} 정답 · ${pass ? (up ? `<b>${rank().name}</b>(으)로 승급했어요!` : "통과했어요!") : "80점까지 조금만 더! 틀린 문제 해설을 보고 다시 도전해요."}</p></div>
+    ${adBox()}
     ${qs.map((q, k) => `<div class="qcard" id="r${k}"></div>`).join("")}
     <button class="btn" id="home">${U} 목록으로</button></div>`;
   qs.forEach((q, k) => renderQ(q, $("#r" + k), {instant: true, given: ans[q.id] || "x", ord: ord[q.id], onAnswer() {}}));
@@ -845,6 +847,7 @@ function finalDone(qs, ans, ord) {
   else talk(pass ? rank().pass : rank().fail, 2600);
   $("#main").innerHTML = `<div class="stack"><div class="result"><div class="eyebrow">최종 모의고사 결과</div><div class="big">${score}점</div>
     <p>${right}/${qs.length} 정답 · ${pass ? (up ? `<b>${rank().name}</b>(으)로 승급했어요! 실제 시험도 이대로만 하면 돼요.` : "합격선을 넘었어요!") : cut.length ? `평균은 ${score}점이지만 ${cut.map(d => esc(d.c.ko)).join(", ")} 과목이 40점 아래라 과락이에요.` : `${FINAL_PASS * 100}점까지 조금만 더! 아래에서 약한 ${U}을 확인해요.`}</p></div>
+    ${adBox()}
     ${again.n ? `<div class="qcard"><h3 style="margin:0 0 8px">처음 본 문제 vs 다시 푼 문제</h3><p>처음 본 문제 <b>${fresh1.r}/${fresh1.n} · ${fresh1.p}%</b><br>전에 모의고사에서 본 문제 <b>${again.r}/${again.n} · ${again.p}%</b></p><p class="note" style="color:#7a6a4a">실력은 <b>처음 본 문제 점수</b>로 판단해요. 다시 푼 문제는 답을 기억해서 높게 나올 수 있어요.</p></div>` : ""}
     <div class="qcard"><h3 style="margin:0 0 8px">${U}별 점수</h3>${doms.map(d => `<div style="margin:8px 0"><div style="display:flex;justify-content:space-between;gap:8px"><span>${SAENG ? "" : d.c.n + ". "}${esc(d.c.ko)}</span><b>${d.r}/${d.n} · ${d.p}%</b></div><div class="bar"><i style="width:${d.p}%"></i></div></div>`).join("")}
     <p class="note" style="color:#7a6a4a">${SAENG ? "40점 아래는 과락, 60점이 안 되는 과목은 핵심 정리와 틀린 문제를 다시 봐요." : "70%가 안 되는 장은 핵심 정리와 틀린 문제를 다시 봐요."}</p></div>
